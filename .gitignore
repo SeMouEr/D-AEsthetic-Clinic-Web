@@ -1,0 +1,62 @@
+*.log
+.DS_Store
+.env
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+/.codex
+/.cursor/
+/.idea
+/.nova
+/.phpunit.cache
+/.vscode
+/.zed
+/auth.json
+/node_modules
+/public/build
+/public/fonts-manifest.dev.json
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/vendor
+_ide_helper.php
+Homestead.json
+Homestead.yaml
+Thumbs.db
+/database/e2e.sqlite
+/playwright-report
+/test-results
+
+# ==========================================================
+# Filter Lokal (Tetap ada di komputer, tidak di-push ke GitHub)
+# ==========================================================
+
+# 1. AI, Agent, Prompt & Dokumentasi Redesain Internal
+/.agents/
+/AGENTS.md
+/CLAUDE.md
+/boost.json
+/Implementation Plan/
+/redesign/
+
+# 2. Catatan, Kredensial, Laporan Audit, Riset & Panduan
+/acaunt
+/account.md
+/KATALOG_PENGUJIAN_*.md
+/LAPORAN_*.md
+/PANDUAN_PRESENTASI_*.md
+/RENCANA_IMPLEMENTASI_*.md
+/RISET_DAN_*.md
+/UAT_PANDUAN_*.md
+
+# 3. Skrip Uji Coba / Scratch & File Sementara
+/scratch/
+/scratch_*.txt
+/Model.png
+
+# 4. Data Asli Klinik & Dump Database
+*.xlsx
+*.xls
+/*.sql

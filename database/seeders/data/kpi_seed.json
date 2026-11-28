@@ -1,0 +1,3501 @@
+{
+  "settings": {
+    "brand_name": "D'Aesthetic Clinic by dr. Eny",
+    "owner_real_name": "dr. Ummi Hani",
+    "city": "Batam",
+    "cap_max_achievement": 1.2,
+    "threshold_almost_achieved": 0.85,
+    "threshold_needs_attention": 0.7,
+    "min_unit_score_for_bonus": 1.0
+  },
+  "period": {
+    "year": 2027,
+    "active_quarter": 1,
+    "status": "berjalan",
+    "parameters": {
+      "year": 2027,
+      "revenue_last_year_million": 1300.0,
+      "target_revenue_q1_million": 330.0,
+      "target_revenue_growth_per_quarter": 0.1,
+      "visits_last_year": 6000,
+      "target_visits_growth": 0.15,
+      "new_patients_last_year": 1500,
+      "target_new_patients_growth": 0.2,
+      "active_quarter": 1,
+      "cumulative_share_q1": 0.23,
+      "cumulative_share_q2": 0.48,
+      "cumulative_share_q3": 0.73,
+      "cumulative_share_q4": 1.0,
+      "is_example": true,
+      "note": "Angka pendapatan, kunjungan, dan pasien baru tahun lalu adalah CONTOH — wajib disesuaikan dengan realisasi klinik."
+    }
+  },
+  "units": [
+    {
+      "code": "U1",
+      "name": "Layanan Medis",
+      "head_title": "Koordinator Layanan Medis",
+      "has_individuals": false,
+      "sort_order": 1,
+      "duties": [
+        "Melaksanakan konsultasi dan tindakan medis estetika sesuai SOP dan kompetensi",
+        "Mengisi informed consent dan rekam medis secara lengkap untuk setiap tindakan",
+        "Menangani, mendokumentasikan, dan melaporkan kejadian tidak diharapkan kepada Dokter Penanggung Jawab",
+        "Memberikan edukasi pasien pra- dan pasca-tindakan",
+        "Menjaga sterilitas ruang tindakan dan alat medis",
+        "Mengusulkan layanan medis baru yang aman dan berbasis bukti"
+      ]
+    },
+    {
+      "code": "U2",
+      "name": "Beautician / Terapis",
+      "head_title": "Kepala Beautician",
+      "has_individuals": true,
+      "sort_order": 2,
+      "duties": [
+        "Melaksanakan treatment kecantikan sesuai SOP dan standar pemakaian BHP",
+        "Menjaga kebersihan dan sterilitas ruang treatment serta peralatan",
+        "Memberikan edukasi perawatan di rumah dan rekomendasi produk sesuai kebutuhan kulit pasien",
+        "Menjadwalkan treatment lanjutan sebelum pasien pulang",
+        "Melaporkan keluhan atau reaksi pasien kepada dokter",
+        "Mengikuti pelatihan untuk menguasai treatment baru",
+        "(Khusus Perawat/Bidan) Melakukan infus hanya atas resep dan pelimpahan wewenang tertulis dari dokter"
+      ]
+    },
+    {
+      "code": "U3",
+      "name": "Front Office & Kasir",
+      "head_title": "Kepala Front Office",
+      "has_individuals": false,
+      "sort_order": 3,
+      "duties": [
+        "Menawarkan produk dan treatment kepada setiap pasien saat registrasi dan pembayaran",
+        "Melayani registrasi, penjadwalan, dan konfirmasi booking H-1",
+        "Mengelola transaksi kasir dan rekonsiliasi kas harian",
+        "Menerima dan menindaklanjuti keluhan pasien",
+        "Mengelola survei kepuasan dan meminta ulasan Google dari pasien",
+        "Mengirim pengingat kontrol/treatment lanjutan kepada pasien",
+        "Menyusun laporan harian kunjungan dan penjualan"
+      ]
+    },
+    {
+      "code": "U4",
+      "name": "Marketing & CS Online",
+      "head_title": "Koordinator Marketing",
+      "has_individuals": false,
+      "sort_order": 4,
+      "duties": [
+        "Menyusun rencana pemasaran, kalender konten, dan anggaran iklan",
+        "Melayani chat calon pasien di WhatsApp dan Instagram hingga booking",
+        "Mengelola Google Business Profile dan merespons ulasan",
+        "Menjalankan kampanye reaktivasi pasien lama dan promo paket",
+        "Melaporkan efektivitas setiap kanal (leads, konversi, biaya per pasien)"
+      ]
+    },
+    {
+      "code": "U5",
+      "name": "Farmasi & Gudang",
+      "head_title": "Penanggung Jawab Farmasi",
+      "has_individuals": false,
+      "sort_order": 5,
+      "duties": [
+        "Merencanakan kebutuhan dan pengadaan BHP, obat, dan produk",
+        "Menyimpan stok dengan prinsip FEFO dan suhu yang sesuai",
+        "Melaksanakan stok opname berkala",
+        "Memverifikasi izin edar BPOM setiap produk yang dipakai dan dijual",
+        "Menyusun laporan stok, pemakaian, dan barang kedaluwarsa"
+      ]
+    },
+    {
+      "code": "U6",
+      "name": "Keuangan, SDM & Umum",
+      "head_title": "Kepala Keuangan & Umum",
+      "has_individuals": false,
+      "sort_order": 6,
+      "duties": [
+        "Menyusun RAB, laporan keuangan, dan laporan laba rugi bulanan",
+        "Mengelola pembayaran, pajak, dan arus kas klinik",
+        "Mengelola administrasi SDM: rekrutmen, absensi, penggajian, dan pelatihan",
+        "Memastikan izin klinik serta STR/SIP tenaga kesehatan tetap berlaku",
+        "Mengatur pemeliharaan alat, fasilitas, dan kebutuhan umum klinik"
+      ]
+    }
+  ],
+  "clinic_indicators": [
+    {
+      "number": 1,
+      "perspective": "Finansial",
+      "name": "Pendapatan Total Klinik",
+      "source": "Laporan keuangan / POS",
+      "uom": "Juta Rp",
+      "nature": "Kumulatif",
+      "direction": "Higher",
+      "weight": 0.11,
+      "support_units": "U1 Medis, U2 Beautician, U3 Front Office, U4 Marketing, U5 Farmasi, U6 Keuangan & Umum",
+      "explanation": "Total pendapatan, kumulatif. = jumlah pendapatan Unit 1–4; tiap transaksi dikreditkan ke satu unit sesuai kode sumber di POS (lihat Aturan Atribusi di sheet Distribusi KPI).",
+      "targets": [
+        330.0,
+        693.0,
+        1092.3,
+        1531.53
+      ],
+      "target_modes": [
+        "derived",
+        "derived",
+        "derived",
+        "derived"
+      ],
+      "is_summable_from_units": true,
+      "is_example": false
+    },
+    {
+      "number": 2,
+      "perspective": "Finansial",
+      "name": "Pertumbuhan Pendapatan (YoY)",
+      "source": "Laporan keuangan",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.05,
+      "support_units": "U6 Keuangan & Umum",
+      "explanation": "Target pendapatan tahunan ÷ pendapatan tahun lalu − 1.",
+      "targets": [
+        0.1781,
+        0.1781,
+        0.1781,
+        0.1781
+      ],
+      "target_modes": [
+        "derived",
+        "derived",
+        "derived",
+        "derived"
+      ],
+      "is_summable_from_units": false,
+      "is_example": false
+    },
+    {
+      "number": 3,
+      "perspective": "Finansial",
+      "name": "Margin Laba Bersih",
+      "source": "Laporan laba rugi",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.05,
+      "support_units": "U6 Keuangan & Umum",
+      "explanation": "Laba bersih ÷ pendapatan total.",
+      "targets": [
+        0.15,
+        0.18,
+        0.18,
+        0.2
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "is_summable_from_units": false,
+      "is_example": false
+    },
+    {
+      "number": 4,
+      "perspective": "Finansial",
+      "name": "Kontribusi Penjualan Produk Skincare",
+      "source": "POS",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.03,
+      "support_units": "U3 Front Office",
+      "explanation": "Pendapatan produk ÷ pendapatan total.",
+      "targets": [
+        0.25,
+        0.25,
+        0.28,
+        0.3
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "is_summable_from_units": false,
+      "is_example": false
+    },
+    {
+      "number": 5,
+      "perspective": "Finansial",
+      "name": "Rata-rata Nilai Transaksi per Kunjungan",
+      "source": "POS",
+      "uom": "Ribu Rp",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.03,
+      "support_units": "U3 Front Office",
+      "explanation": "Pendapatan ÷ jumlah kunjungan. CONTOH angka.",
+      "targets": [
+        400.0,
+        420.0,
+        430.0,
+        450.0
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "is_summable_from_units": false,
+      "is_example": true
+    },
+    {
+      "number": 6,
+      "perspective": "Finansial",
+      "name": "Rasio Biaya Bahan Habis Pakai (BHP)",
+      "source": "Laporan stok & keuangan",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Lower",
+      "weight": 0.03,
+      "support_units": "U2 Beautician, U5 Farmasi",
+      "explanation": "Biaya BHP & obat treatment ÷ pendapatan treatment.",
+      "targets": [
+        0.3,
+        0.3,
+        0.3,
+        0.3
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "is_summable_from_units": false,
+      "is_example": false
+    },
+    {
+      "number": 7,
+      "perspective": "Finansial",
+      "name": "Nilai Produk/Obat Kedaluwarsa",
+      "source": "Kartu stok",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Lower",
+      "weight": 0.02,
+      "support_units": "U5 Farmasi",
+      "explanation": "Nilai stok kedaluwarsa/rusak ÷ nilai persediaan.",
+      "targets": [
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "is_summable_from_units": false,
+      "is_example": false
+    },
+    {
+      "number": 8,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Jumlah Kunjungan Pasien",
+      "source": "Sistem booking / RM",
+      "uom": "Kunjungan",
+      "nature": "Kumulatif",
+      "direction": "Higher",
+      "weight": 0.06,
+      "support_units": "U1 Medis, U2 Beautician, U4 Marketing",
+      "explanation": "Total kunjungan, kumulatif. = jumlah target Unit 1 + Unit 2. Dipantau juga oleh Marketing.",
+      "targets": [
+        1587.0,
+        3312.0,
+        5037.0,
+        6900.0
+      ],
+      "target_modes": [
+        "derived",
+        "derived",
+        "derived",
+        "derived"
+      ],
+      "is_summable_from_units": true,
+      "is_example": false
+    },
+    {
+      "number": 9,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Jumlah Pasien Baru",
+      "source": "Rekam medis",
+      "uom": "Orang",
+      "nature": "Kumulatif",
+      "direction": "Higher",
+      "weight": 0.05,
+      "support_units": "U3 Front Office, U4 Marketing",
+      "explanation": "Pasien pertama kali terdaftar, kumulatif. = jumlah target Unit 3 + Unit 4.",
+      "targets": [
+        414.0,
+        864.0,
+        1314.0,
+        1800.0
+      ],
+      "target_modes": [
+        "derived",
+        "derived",
+        "derived",
+        "derived"
+      ],
+      "is_summable_from_units": true,
+      "is_example": false
+    },
+    {
+      "number": 10,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Tingkat Retensi Pasien (kembali ≤ 90 hari)",
+      "source": "Rekam medis / CRM",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.05,
+      "support_units": "U2 Beautician, U3 Front Office, U4 Marketing",
+      "explanation": "Pasien kembali ≤ 90 hari ÷ pasien periode sebelumnya.",
+      "targets": [
+        0.5,
+        0.55,
+        0.55,
+        0.6
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "is_summable_from_units": false,
+      "is_example": false
+    },
+    {
+      "number": 11,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Konversi Konsultasi → Treatment",
+      "source": "Rekam medis / POS",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.03,
+      "support_units": "U1 Medis",
+      "explanation": "Konsultasi yang lanjut treatment ÷ total konsultasi.",
+      "targets": [
+        0.55,
+        0.6,
+        0.6,
+        0.65
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "is_summable_from_units": false,
+      "is_example": false
+    },
+    {
+      "number": 12,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Konversi Leads Online → Booking",
+      "source": "WhatsApp / Instagram / CRM",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.03,
+      "support_units": "U4 Marketing",
+      "explanation": "Leads yang menjadi booking ÷ total leads.",
+      "targets": [
+        0.2,
+        0.22,
+        0.25,
+        0.25
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "is_summable_from_units": false,
+      "is_example": false
+    },
+    {
+      "number": 13,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Indeks Kepuasan Pasien",
+      "source": "Survei pasca-treatment",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.04,
+      "support_units": "U1 Medis, U2 Beautician, U3 Front Office",
+      "explanation": "Responden puas/sangat puas ÷ total responden.",
+      "targets": [
+        0.9,
+        0.9,
+        0.9,
+        0.9
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "is_summable_from_units": false,
+      "is_example": false
+    },
+    {
+      "number": 14,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Rating Google Maps",
+      "source": "Google Business Profile",
+      "uom": "Skor (1–5)",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.03,
+      "support_units": "U4 Marketing",
+      "explanation": "Rating rata-rata di akhir periode.",
+      "targets": [
+        4.7,
+        4.7,
+        4.7,
+        4.7
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "is_summable_from_units": false,
+      "is_example": false
+    },
+    {
+      "number": 15,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Ulasan Baru di Google",
+      "source": "Google Business Profile",
+      "uom": "Ulasan",
+      "nature": "Kumulatif",
+      "direction": "Higher",
+      "weight": 0.02,
+      "support_units": "U3 Front Office, U4 Marketing",
+      "explanation": "Ulasan baru, kumulatif. = jumlah target Unit 3 + Unit 4.",
+      "targets": [
+        30.0,
+        60.0,
+        90.0,
+        120.0
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "is_summable_from_units": true,
+      "is_example": false
+    },
+    {
+      "number": 16,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Tingkat No-Show Booking",
+      "source": "Sistem booking",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Lower",
+      "weight": 0.02,
+      "support_units": "U3 Front Office",
+      "explanation": "Booking tidak datang tanpa pembatalan ÷ total booking.",
+      "targets": [
+        0.1,
+        0.1,
+        0.08,
+        0.08
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "is_summable_from_units": false,
+      "is_example": false
+    },
+    {
+      "number": 17,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Keluhan Diselesaikan ≤ 2×24 Jam",
+      "source": "Log keluhan",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.02,
+      "support_units": "U2 Beautician, U3 Front Office",
+      "explanation": "Keluhan tuntas ≤ 2×24 jam ÷ total keluhan.",
+      "targets": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "is_summable_from_units": false,
+      "is_example": false
+    },
+    {
+      "number": 18,
+      "perspective": "Mutu, Keselamatan & Proses",
+      "name": "Kejadian Tidak Diharapkan (KTD) Serius",
+      "source": "Laporan insiden",
+      "uom": "Kasus",
+      "nature": "Per Periode",
+      "direction": "Lower",
+      "weight": 0.06,
+      "support_units": "U1 Medis, U2 Beautician",
+      "explanation": "Komplikasi/efek samping yang butuh penanganan medis lanjutan.",
+      "targets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "is_summable_from_units": false,
+      "is_example": false
+    },
+    {
+      "number": 19,
+      "perspective": "Mutu, Keselamatan & Proses",
+      "name": "Kelengkapan Informed Consent & Rekam Medis",
+      "source": "Audit sampel RM",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.05,
+      "support_units": "U1 Medis, U2 Beautician, U3 Front Office",
+      "explanation": "Berkas lengkap ÷ berkas diaudit (min. 30 sampel/TW).",
+      "targets": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "is_summable_from_units": false,
+      "is_example": false
+    },
+    {
+      "number": 20,
+      "perspective": "Mutu, Keselamatan & Proses",
+      "name": "Kepatuhan SOP Sterilisasi & Kebersihan",
+      "source": "Checklist audit internal",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.04,
+      "support_units": "U1 Medis, U2 Beautician",
+      "explanation": "Item checklist patuh ÷ item diaudit.",
+      "targets": [
+        0.95,
+        0.95,
+        1.0,
+        1.0
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "is_summable_from_units": false,
+      "is_example": false
+    },
+    {
+      "number": 21,
+      "perspective": "Mutu, Keselamatan & Proses",
+      "name": "Legalitas & Perizinan Aktif",
+      "source": "Dokumen izin",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.03,
+      "support_units": "U5 Farmasi, U6 Keuangan & Umum",
+      "explanation": "Izin klinik, STR/SIP, izin edar produk yang berlaku ÷ yang wajib.",
+      "targets": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "is_summable_from_units": false,
+      "is_example": false
+    },
+    {
+      "number": 22,
+      "perspective": "Mutu, Keselamatan & Proses",
+      "name": "Waktu Tunggu Pasien",
+      "source": "Sistem booking",
+      "uom": "Menit",
+      "nature": "Per Periode",
+      "direction": "Lower",
+      "weight": 0.02,
+      "support_units": "U1 Medis, U3 Front Office",
+      "explanation": "Rata-rata selisih jam janji dengan mulai tindakan.",
+      "targets": [
+        15.0,
+        15.0,
+        15.0,
+        15.0
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "is_summable_from_units": false,
+      "is_example": false
+    },
+    {
+      "number": 23,
+      "perspective": "Mutu, Keselamatan & Proses",
+      "name": "Utilisasi Kapasitas Ruang/Jadwal Treatment",
+      "source": "Sistem booking",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.02,
+      "support_units": "U3 Front Office, U5 Farmasi",
+      "explanation": "Slot terisi ÷ slot tersedia.",
+      "targets": [
+        0.65,
+        0.7,
+        0.7,
+        0.75
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "is_summable_from_units": false,
+      "is_example": false
+    },
+    {
+      "number": 24,
+      "perspective": "Mutu, Keselamatan & Proses",
+      "name": "Ketersediaan Alat (Uptime)",
+      "source": "Log perawatan alat",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.02,
+      "support_units": "U6 Keuangan & Umum",
+      "explanation": "Jam alat berfungsi ÷ jam operasional.",
+      "targets": [
+        0.98,
+        0.98,
+        0.98,
+        0.98
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "is_summable_from_units": false,
+      "is_example": false
+    },
+    {
+      "number": 25,
+      "perspective": "SDM & Pengembangan",
+      "name": "Jam Pelatihan per Tenaga Medis/Terapis",
+      "source": "Daftar hadir / sertifikat",
+      "uom": "Jam/orang",
+      "nature": "Kumulatif",
+      "direction": "Higher",
+      "weight": 0.03,
+      "support_units": "U6 Keuangan & Umum",
+      "explanation": "Total jam pelatihan ÷ jumlah tenaga medis/terapis.",
+      "targets": [
+        6.0,
+        12.0,
+        18.0,
+        24.0
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "is_summable_from_units": false,
+      "is_example": false
+    },
+    {
+      "number": 26,
+      "perspective": "SDM & Pengembangan",
+      "name": "Produktivitas Terapis",
+      "source": "Sistem booking",
+      "uom": "Tindakan/hari",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.02,
+      "support_units": "U2 Beautician",
+      "explanation": "Total tindakan ÷ (terapis × hari kerja).",
+      "targets": [
+        5.0,
+        5.0,
+        6.0,
+        6.0
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "is_summable_from_units": false,
+      "is_example": false
+    },
+    {
+      "number": 27,
+      "perspective": "SDM & Pengembangan",
+      "name": "Turnover Karyawan",
+      "source": "Data SDM",
+      "uom": "%",
+      "nature": "Kumulatif",
+      "direction": "Lower",
+      "weight": 0.02,
+      "support_units": "U6 Keuangan & Umum",
+      "explanation": "Karyawan keluar ÷ rata-rata karyawan, kumulatif.",
+      "targets": [
+        0.03,
+        0.05,
+        0.08,
+        0.1
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "is_summable_from_units": false,
+      "is_example": false
+    },
+    {
+      "number": 28,
+      "perspective": "SDM & Pengembangan",
+      "name": "Layanan/Treatment Baru Diluncurkan",
+      "source": "Daftar layanan",
+      "uom": "Jumlah",
+      "nature": "Kumulatif",
+      "direction": "Higher",
+      "weight": 0.02,
+      "support_units": "U1 Medis, U2 Beautician",
+      "explanation": "Treatment/paket baru resmi dijual. = jumlah target Unit 1 + Unit 2.",
+      "targets": [
+        0.0,
+        1.0,
+        1.0,
+        2.0
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "is_summable_from_units": true,
+      "is_example": false
+    }
+  ],
+  "unit_indicators": [
+    {
+      "unit_code": "U1",
+      "number": 1,
+      "perspective": "Finansial",
+      "name": "Pendapatan dari Konsultasi & Treatment Dokter",
+      "supports_clinic_kpi": [
+        1
+      ],
+      "source": "POS (kode sumber: DOKTER)",
+      "uom": "Juta Rp",
+      "nature": "Kumulatif",
+      "direction": "Higher",
+      "weight": 0.2,
+      "explanation": "Biaya konsultasi + tindakan yang dikerjakan dokter sendiri, kumulatif. Infus yang dikerjakan perawat/bidan dikreditkan ke Unit Beautician.",
+      "targets": [
+        83.0,
+        173.0,
+        273.0,
+        383.0
+      ],
+      "target_modes": [
+        "share",
+        "share",
+        "share",
+        "share"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U1",
+      "number": 2,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Kunjungan Pasien Layanan Medis",
+      "supports_clinic_kpi": [
+        8
+      ],
+      "source": "Rekam medis",
+      "uom": "Kunjungan",
+      "nature": "Kumulatif",
+      "direction": "Higher",
+      "weight": 0.1,
+      "explanation": "Kunjungan yang layanan utamanya konsultasi/tindakan dokter, kumulatif.",
+      "targets": [
+        635.0,
+        1325.0,
+        2015.0,
+        2760.0
+      ],
+      "target_modes": [
+        "share",
+        "share",
+        "share",
+        "share"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U1",
+      "number": 3,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Konversi Konsultasi → Treatment",
+      "supports_clinic_kpi": [
+        11
+      ],
+      "source": "Rekam medis / POS",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.15,
+      "explanation": "Konsultasi yang lanjut treatment ÷ total konsultasi.",
+      "targets": [
+        0.55,
+        0.6,
+        0.6,
+        0.65
+      ],
+      "target_modes": [
+        "link",
+        "link",
+        "link",
+        "link"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U1",
+      "number": 4,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Kepuasan Pasien Layanan Medis",
+      "supports_clinic_kpi": [
+        13
+      ],
+      "source": "Survei",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.1,
+      "explanation": "Responden puas/sangat puas pada pertanyaan layanan dokter.",
+      "targets": [
+        0.9,
+        0.9,
+        0.9,
+        0.9
+      ],
+      "target_modes": [
+        "link",
+        "link",
+        "link",
+        "link"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U1",
+      "number": 5,
+      "perspective": "Mutu, Keselamatan & Proses",
+      "name": "KTD Serius dari Tindakan Medis",
+      "supports_clinic_kpi": [
+        18
+      ],
+      "source": "Laporan insiden",
+      "uom": "Kasus",
+      "nature": "Per Periode",
+      "direction": "Lower",
+      "weight": 0.2,
+      "explanation": "Komplikasi yang butuh penanganan medis lanjutan.",
+      "targets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "target_modes": [
+        "link",
+        "link",
+        "link",
+        "link"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U1",
+      "number": 6,
+      "perspective": "Mutu, Keselamatan & Proses",
+      "name": "Kelengkapan Informed Consent & Rekam Medis",
+      "supports_clinic_kpi": [
+        19
+      ],
+      "source": "Audit sampel RM",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.1,
+      "explanation": "Berkas lengkap ÷ berkas diaudit.",
+      "targets": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "target_modes": [
+        "link",
+        "link",
+        "link",
+        "link"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U1",
+      "number": 7,
+      "perspective": "Mutu, Keselamatan & Proses",
+      "name": "Kepatuhan SOP Sterilisasi Ruang Tindakan",
+      "supports_clinic_kpi": [
+        20
+      ],
+      "source": "Checklist audit",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.05,
+      "explanation": "Item checklist patuh ÷ item diaudit.",
+      "targets": [
+        0.95,
+        0.95,
+        1.0,
+        1.0
+      ],
+      "target_modes": [
+        "link",
+        "link",
+        "link",
+        "link"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U1",
+      "number": 8,
+      "perspective": "Mutu, Keselamatan & Proses",
+      "name": "Waktu Tunggu Konsultasi Dokter",
+      "supports_clinic_kpi": [
+        22
+      ],
+      "source": "Sistem booking",
+      "uom": "Menit",
+      "nature": "Per Periode",
+      "direction": "Lower",
+      "weight": 0.05,
+      "explanation": "Rata-rata selisih jam janji dengan mulai konsultasi.",
+      "targets": [
+        15.0,
+        15.0,
+        15.0,
+        15.0
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U1",
+      "number": 9,
+      "perspective": "SDM & Pengembangan",
+      "name": "Layanan Medis Baru Diluncurkan",
+      "supports_clinic_kpi": [
+        28
+      ],
+      "source": "Daftar layanan",
+      "uom": "Jumlah",
+      "nature": "Kumulatif",
+      "direction": "Higher",
+      "weight": 0.05,
+      "explanation": "Tindakan medis baru yang resmi dijual, kumulatif.",
+      "targets": [
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U2",
+      "number": 1,
+      "perspective": "Finansial",
+      "name": "Pendapatan dari Tawaran Treatment Beautician",
+      "supports_clinic_kpi": [
+        1
+      ],
+      "source": "POS (kode sumber: BEAUTICIAN)",
+      "uom": "Juta Rp",
+      "nature": "Kumulatif",
+      "direction": "Higher",
+      "weight": 0.15,
+      "explanation": "Treatment tambahan/lanjutan yang ditawarkan beautician dan diambil pasien, kumulatif dari awal tahun.",
+      "targets": [
+        83.0,
+        173.0,
+        273.0,
+        383.0
+      ],
+      "target_modes": [
+        "share",
+        "share",
+        "share",
+        "share"
+      ],
+      "mutual_group": null,
+      "aggregation": "sum",
+      "is_example": false
+    },
+    {
+      "unit_code": "U2",
+      "number": 2,
+      "perspective": "Finansial",
+      "name": "Pendapatan Tindakan Infus (delegasi dokter)",
+      "supports_clinic_kpi": [
+        1
+      ],
+      "source": "POS (kode sumber: INFUS)",
+      "uom": "Juta Rp",
+      "nature": "Kumulatif",
+      "direction": "Higher",
+      "weight": 0.1,
+      "explanation": "Tindakan infus yang dikerjakan beautician Perawat/Bidan atas resep dokter, kumulatif. Biaya konsultasi tetap milik dokter.",
+      "targets": [
+        33.0,
+        69.0,
+        109.0,
+        153.0
+      ],
+      "target_modes": [
+        "share",
+        "share",
+        "share",
+        "share"
+      ],
+      "mutual_group": null,
+      "aggregation": "sum",
+      "is_example": false
+    },
+    {
+      "unit_code": "U2",
+      "number": 3,
+      "perspective": "Finansial",
+      "name": "Konversi Tawaran Treatment Beautician",
+      "supports_clinic_kpi": [
+        1,
+        10
+      ],
+      "source": "POS / catatan terapis",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.05,
+      "explanation": "Pasien yang mengambil treatment tambahan/lanjutan ÷ pasien yang ditawari.",
+      "targets": [
+        0.25,
+        0.3,
+        0.3,
+        0.35
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "mutual_group": null,
+      "aggregation": "avg",
+      "is_example": false
+    },
+    {
+      "unit_code": "U2",
+      "number": 4,
+      "perspective": "Finansial",
+      "name": "Selisih Pemakaian BHP vs Standar",
+      "supports_clinic_kpi": [
+        6
+      ],
+      "source": "Kartu pemakaian BHP",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Lower",
+      "weight": 0.05,
+      "explanation": "(Pemakaian aktual − standar) ÷ standar.",
+      "targets": [
+        0.05,
+        0.05,
+        0.05,
+        0.05
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "mutual_group": null,
+      "aggregation": "avg",
+      "is_example": false
+    },
+    {
+      "unit_code": "U2",
+      "number": 5,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Kunjungan Treatment Ditangani",
+      "supports_clinic_kpi": [
+        8
+      ],
+      "source": "Sistem booking",
+      "uom": "Kunjungan",
+      "nature": "Kumulatif",
+      "direction": "Higher",
+      "weight": 0.1,
+      "explanation": "Kunjungan yang layanan utamanya treatment terapis, kumulatif.",
+      "targets": [
+        952.0,
+        1987.0,
+        3022.0,
+        4140.0
+      ],
+      "target_modes": [
+        "share",
+        "share",
+        "share",
+        "share"
+      ],
+      "mutual_group": null,
+      "aggregation": "sum",
+      "is_example": false
+    },
+    {
+      "unit_code": "U2",
+      "number": 6,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Pasien Rebooking Sebelum Pulang",
+      "supports_clinic_kpi": [
+        10
+      ],
+      "source": "Sistem booking",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.05,
+      "explanation": "Pasien yang langsung menjadwalkan treatment berikutnya ÷ pasien ditangani.",
+      "targets": [
+        0.35,
+        0.4,
+        0.4,
+        0.45
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "mutual_group": null,
+      "aggregation": "avg",
+      "is_example": false
+    },
+    {
+      "unit_code": "U2",
+      "number": 7,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Kepuasan Pasien Layanan Terapis",
+      "supports_clinic_kpi": [
+        13
+      ],
+      "source": "Survei",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.1,
+      "explanation": "Responden puas/sangat puas pada pertanyaan terapis.",
+      "targets": [
+        0.9,
+        0.9,
+        0.9,
+        0.9
+      ],
+      "target_modes": [
+        "link",
+        "link",
+        "link",
+        "link"
+      ],
+      "mutual_group": null,
+      "aggregation": "avg",
+      "is_example": false
+    },
+    {
+      "unit_code": "U2",
+      "number": 8,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Keluhan/Insiden akibat Tindakan Terapis",
+      "supports_clinic_kpi": [
+        18,
+        17
+      ],
+      "source": "Log keluhan & insiden",
+      "uom": "Kasus",
+      "nature": "Per Periode",
+      "direction": "Lower",
+      "weight": 0.1,
+      "explanation": "Keluhan/efek samping yang terbukti dari tindakan terapis.",
+      "targets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "mutual_group": null,
+      "aggregation": "sum",
+      "is_example": false
+    },
+    {
+      "unit_code": "U2",
+      "number": 9,
+      "perspective": "Mutu, Keselamatan & Proses",
+      "name": "Kepatuhan SOP Sterilisasi & Kebersihan",
+      "supports_clinic_kpi": [
+        20
+      ],
+      "source": "Checklist audit",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.1,
+      "explanation": "Item checklist patuh ÷ item diaudit.",
+      "targets": [
+        0.95,
+        0.95,
+        1.0,
+        1.0
+      ],
+      "target_modes": [
+        "link",
+        "link",
+        "link",
+        "link"
+      ],
+      "mutual_group": null,
+      "aggregation": "avg",
+      "is_example": false
+    },
+    {
+      "unit_code": "U2",
+      "number": 10,
+      "perspective": "Mutu, Keselamatan & Proses",
+      "name": "KTD pada Tindakan Infus",
+      "supports_clinic_kpi": [
+        18
+      ],
+      "source": "Laporan insiden",
+      "uom": "Kasus",
+      "nature": "Per Periode",
+      "direction": "Lower",
+      "weight": 0.05,
+      "explanation": "Reaksi/komplikasi infus yang butuh penanganan medis lanjutan.",
+      "targets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "mutual_group": null,
+      "aggregation": "sum",
+      "is_example": false
+    },
+    {
+      "unit_code": "U2",
+      "number": 11,
+      "perspective": "Mutu, Keselamatan & Proses",
+      "name": "Kepatuhan SOP Infus (resep dokter & informed consent)",
+      "supports_clinic_kpi": [
+        19,
+        20
+      ],
+      "source": "Audit berkas infus",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.05,
+      "explanation": "Tindakan infus dengan resep dokter, informed consent, dan catatan pemantauan lengkap ÷ total tindakan infus.",
+      "targets": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "mutual_group": null,
+      "aggregation": "avg",
+      "is_example": false
+    },
+    {
+      "unit_code": "U2",
+      "number": 12,
+      "perspective": "SDM & Pengembangan",
+      "name": "Produktivitas Terapis",
+      "supports_clinic_kpi": [
+        26
+      ],
+      "source": "Sistem booking",
+      "uom": "Tindakan/hari",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.05,
+      "explanation": "Total tindakan ÷ (terapis × hari kerja).",
+      "targets": [
+        5.0,
+        5.0,
+        6.0,
+        6.0
+      ],
+      "target_modes": [
+        "link",
+        "link",
+        "link",
+        "link"
+      ],
+      "mutual_group": null,
+      "aggregation": "avg",
+      "is_example": false
+    },
+    {
+      "unit_code": "U2",
+      "number": 13,
+      "perspective": "SDM & Pengembangan",
+      "name": "Treatment Baru Diluncurkan",
+      "supports_clinic_kpi": [
+        28
+      ],
+      "source": "Daftar layanan",
+      "uom": "Jumlah",
+      "nature": "Kumulatif",
+      "direction": "Higher",
+      "weight": 0.05,
+      "explanation": "Treatment non-medis baru yang resmi dijual, kumulatif.",
+      "targets": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U3",
+      "number": 1,
+      "perspective": "Finansial",
+      "name": "Pendapatan dari Tawaran Produk & Treatment di Front Desk",
+      "supports_clinic_kpi": [
+        1,
+        4
+      ],
+      "source": "POS (kode sumber: FRONT OFFICE)",
+      "uom": "Juta Rp",
+      "nature": "Kumulatif",
+      "direction": "Higher",
+      "weight": 0.2,
+      "explanation": "Produk dan treatment yang ditawarkan admin saat registrasi/pembayaran dan diambil pasien, kumulatif. Saling isi dengan Marketing.",
+      "targets": [
+        50.0,
+        104.0,
+        164.0,
+        230.0
+      ],
+      "target_modes": [
+        "share",
+        "share",
+        "share",
+        "share"
+      ],
+      "mutual_group": "revenue",
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U3",
+      "number": 2,
+      "perspective": "Finansial",
+      "name": "Kontribusi Penjualan Produk Skincare",
+      "supports_clinic_kpi": [
+        4
+      ],
+      "source": "POS",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.05,
+      "explanation": "Pendapatan produk ÷ pendapatan total.",
+      "targets": [
+        0.25,
+        0.25,
+        0.28,
+        0.3
+      ],
+      "target_modes": [
+        "link",
+        "link",
+        "link",
+        "link"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U3",
+      "number": 3,
+      "perspective": "Finansial",
+      "name": "Akurasi Transaksi & Kas",
+      "supports_clinic_kpi": [
+        1
+      ],
+      "source": "Rekap kasir",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.05,
+      "explanation": "Hari tanpa selisih kas ÷ hari kerja.",
+      "targets": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U3",
+      "number": 4,
+      "perspective": "Finansial",
+      "name": "Rata-rata Nilai Transaksi per Kunjungan",
+      "supports_clinic_kpi": [
+        5
+      ],
+      "source": "POS",
+      "uom": "Ribu Rp",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.1,
+      "explanation": "Pendapatan ÷ kunjungan.",
+      "targets": [
+        400.0,
+        420.0,
+        430.0,
+        450.0
+      ],
+      "target_modes": [
+        "link",
+        "link",
+        "link",
+        "link"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U3",
+      "number": 5,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Pasien Baru Walk-in & Referensi",
+      "supports_clinic_kpi": [
+        9
+      ],
+      "source": "Rekam medis (sumber info)",
+      "uom": "Orang",
+      "nature": "Kumulatif",
+      "direction": "Higher",
+      "weight": 0.1,
+      "explanation": "Pasien baru dari walk-in dan rekomendasi pasien, kumulatif. Saling isi dengan Marketing.",
+      "targets": [
+        166.0,
+        346.0,
+        526.0,
+        720.0
+      ],
+      "target_modes": [
+        "share",
+        "share",
+        "share",
+        "share"
+      ],
+      "mutual_group": "new_patients",
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U3",
+      "number": 6,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Retensi Pasien (reminder kontrol)",
+      "supports_clinic_kpi": [
+        10
+      ],
+      "source": "CRM",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.1,
+      "explanation": "Pasien kembali ≤ 90 hari ÷ pasien periode sebelumnya.",
+      "targets": [
+        0.5,
+        0.55,
+        0.55,
+        0.6
+      ],
+      "target_modes": [
+        "link",
+        "link",
+        "link",
+        "link"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U3",
+      "number": 7,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Kepuasan Pasien atas Pelayanan Front Office",
+      "supports_clinic_kpi": [
+        13
+      ],
+      "source": "Survei",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.05,
+      "explanation": "Responden puas/sangat puas pada pertanyaan pelayanan FO.",
+      "targets": [
+        0.9,
+        0.9,
+        0.9,
+        0.9
+      ],
+      "target_modes": [
+        "link",
+        "link",
+        "link",
+        "link"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U3",
+      "number": 8,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Ulasan Google dari Pasien yang Datang",
+      "supports_clinic_kpi": [
+        15
+      ],
+      "source": "Google Business Profile",
+      "uom": "Ulasan",
+      "nature": "Kumulatif",
+      "direction": "Higher",
+      "weight": 0.05,
+      "explanation": "Ulasan yang diminta saat pasien selesai transaksi, kumulatif.",
+      "targets": [
+        15.0,
+        30.0,
+        45.0,
+        60.0
+      ],
+      "target_modes": [
+        "share",
+        "share",
+        "share",
+        "share"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U3",
+      "number": 9,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Tingkat No-Show (konfirmasi H-1)",
+      "supports_clinic_kpi": [
+        16
+      ],
+      "source": "Sistem booking",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Lower",
+      "weight": 0.1,
+      "explanation": "Booking tidak datang ÷ total booking.",
+      "targets": [
+        0.1,
+        0.1,
+        0.08,
+        0.08
+      ],
+      "target_modes": [
+        "link",
+        "link",
+        "link",
+        "link"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U3",
+      "number": 10,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Keluhan Diselesaikan ≤ 2×24 Jam",
+      "supports_clinic_kpi": [
+        17
+      ],
+      "source": "Log keluhan",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.05,
+      "explanation": "Keluhan tuntas ≤ 2×24 jam ÷ keluhan.",
+      "targets": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "target_modes": [
+        "link",
+        "link",
+        "link",
+        "link"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U3",
+      "number": 11,
+      "perspective": "Mutu, Keselamatan & Proses",
+      "name": "Kelengkapan Data Registrasi Pasien",
+      "supports_clinic_kpi": [
+        19
+      ],
+      "source": "Rekam medis",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.05,
+      "explanation": "Data pasien baru lengkap (kontak, riwayat alergi) ÷ pasien baru.",
+      "targets": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U3",
+      "number": 12,
+      "perspective": "Mutu, Keselamatan & Proses",
+      "name": "Waktu Tunggu Pasien",
+      "supports_clinic_kpi": [
+        22
+      ],
+      "source": "Sistem booking",
+      "uom": "Menit",
+      "nature": "Per Periode",
+      "direction": "Lower",
+      "weight": 0.05,
+      "explanation": "Selisih jam janji dengan mulai tindakan.",
+      "targets": [
+        15.0,
+        15.0,
+        15.0,
+        15.0
+      ],
+      "target_modes": [
+        "link",
+        "link",
+        "link",
+        "link"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U3",
+      "number": 13,
+      "perspective": "Mutu, Keselamatan & Proses",
+      "name": "Utilisasi Slot Jadwal Treatment",
+      "supports_clinic_kpi": [
+        23
+      ],
+      "source": "Sistem booking",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.05,
+      "explanation": "Slot terisi ÷ slot tersedia.",
+      "targets": [
+        0.65,
+        0.7,
+        0.7,
+        0.75
+      ],
+      "target_modes": [
+        "link",
+        "link",
+        "link",
+        "link"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U4",
+      "number": 1,
+      "perspective": "Finansial",
+      "name": "Pendapatan dari Penjualan Online",
+      "supports_clinic_kpi": [
+        1
+      ],
+      "source": "POS / CRM (kode sumber: ONLINE)",
+      "uom": "Juta Rp",
+      "nature": "Kumulatif",
+      "direction": "Higher",
+      "weight": 0.2,
+      "explanation": "Paket, voucher, produk, dan booking treatment yang closing lewat WA, Instagram, marketplace, kumulatif. Saling isi dengan Front Office.",
+      "targets": [
+        81.0,
+        174.0,
+        273.3,
+        382.53
+      ],
+      "target_modes": [
+        "share",
+        "share",
+        "share",
+        "share"
+      ],
+      "mutual_group": "revenue",
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U4",
+      "number": 2,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Leads Baru Masuk",
+      "supports_clinic_kpi": [
+        9,
+        12
+      ],
+      "source": "WhatsApp / Instagram / CRM",
+      "uom": "Leads",
+      "nature": "Kumulatif",
+      "direction": "Higher",
+      "weight": 0.1,
+      "explanation": "Calon pasien baru yang chat/DM, kumulatif. CONTOH angka.",
+      "targets": [
+        1200.0,
+        2500.0,
+        3800.0,
+        5000.0
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": true
+    },
+    {
+      "unit_code": "U4",
+      "number": 3,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Pasien Baru dari Kanal Digital",
+      "supports_clinic_kpi": [
+        9
+      ],
+      "source": "Rekam medis (sumber info)",
+      "uom": "Orang",
+      "nature": "Kumulatif",
+      "direction": "Higher",
+      "weight": 0.15,
+      "explanation": "Pasien baru yang datang dari media sosial/iklan, kumulatif. Saling isi dengan Front Office.",
+      "targets": [
+        248.0,
+        518.0,
+        788.0,
+        1080.0
+      ],
+      "target_modes": [
+        "share",
+        "share",
+        "share",
+        "share"
+      ],
+      "mutual_group": "new_patients",
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U4",
+      "number": 4,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Konversi Leads → Booking",
+      "supports_clinic_kpi": [
+        12
+      ],
+      "source": "CRM",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.15,
+      "explanation": "Leads menjadi booking ÷ total leads.",
+      "targets": [
+        0.2,
+        0.22,
+        0.25,
+        0.25
+      ],
+      "target_modes": [
+        "link",
+        "link",
+        "link",
+        "link"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U4",
+      "number": 5,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Waktu Respons Pertama Chat",
+      "supports_clinic_kpi": [
+        12
+      ],
+      "source": "WhatsApp Business",
+      "uom": "Menit",
+      "nature": "Per Periode",
+      "direction": "Lower",
+      "weight": 0.1,
+      "explanation": "Rata-rata waktu balasan pertama di jam operasional.",
+      "targets": [
+        10.0,
+        10.0,
+        10.0,
+        10.0
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U4",
+      "number": 6,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Pasien Lama Kembali dari Kampanye",
+      "supports_clinic_kpi": [
+        10
+      ],
+      "source": "CRM / POS",
+      "uom": "Orang",
+      "nature": "Kumulatif",
+      "direction": "Higher",
+      "weight": 0.1,
+      "explanation": "Pasien tidak aktif > 90 hari yang kembali lewat broadcast/promo. CONTOH angka.",
+      "targets": [
+        90.0,
+        180.0,
+        270.0,
+        360.0
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": true
+    },
+    {
+      "unit_code": "U4",
+      "number": 7,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Rating Google Maps",
+      "supports_clinic_kpi": [
+        14
+      ],
+      "source": "Google Business Profile",
+      "uom": "Skor (1–5)",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.1,
+      "explanation": "Rating rata-rata di akhir periode.",
+      "targets": [
+        4.7,
+        4.7,
+        4.7,
+        4.7
+      ],
+      "target_modes": [
+        "link",
+        "link",
+        "link",
+        "link"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U4",
+      "number": 8,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Ulasan Google dari Kanal Online",
+      "supports_clinic_kpi": [
+        15
+      ],
+      "source": "Google Business Profile",
+      "uom": "Ulasan",
+      "nature": "Kumulatif",
+      "direction": "Higher",
+      "weight": 0.05,
+      "explanation": "Ulasan dari ajakan follow-up online, kumulatif.",
+      "targets": [
+        15.0,
+        30.0,
+        45.0,
+        60.0
+      ],
+      "target_modes": [
+        "share",
+        "share",
+        "share",
+        "share"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U4",
+      "number": 9,
+      "perspective": "Pelanggan & Pemasaran",
+      "name": "Total Kunjungan Pasien Klinik",
+      "supports_clinic_kpi": [
+        8
+      ],
+      "source": "Sistem booking / RM",
+      "uom": "Kunjungan",
+      "nature": "Kumulatif",
+      "direction": "Higher",
+      "weight": 0.05,
+      "explanation": "Seluruh pasien yang datang ke klinik, kumulatif — ukuran efektivitas pemasaran secara keseluruhan.",
+      "targets": [
+        1587.0,
+        3312.0,
+        5037.0,
+        6900.0
+      ],
+      "target_modes": [
+        "link",
+        "link",
+        "link",
+        "link"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U5",
+      "number": 1,
+      "perspective": "Finansial",
+      "name": "Rasio Biaya BHP",
+      "supports_clinic_kpi": [
+        6
+      ],
+      "source": "Laporan stok & keuangan",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Lower",
+      "weight": 0.2,
+      "explanation": "Biaya BHP & obat treatment ÷ pendapatan treatment.",
+      "targets": [
+        0.3,
+        0.3,
+        0.3,
+        0.3
+      ],
+      "target_modes": [
+        "link",
+        "link",
+        "link",
+        "link"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U5",
+      "number": 2,
+      "perspective": "Finansial",
+      "name": "Nilai Produk/Obat Kedaluwarsa",
+      "supports_clinic_kpi": [
+        7
+      ],
+      "source": "Kartu stok",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Lower",
+      "weight": 0.2,
+      "explanation": "Nilai stok kedaluwarsa/rusak ÷ nilai persediaan.",
+      "targets": [
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "target_modes": [
+        "link",
+        "link",
+        "link",
+        "link"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U5",
+      "number": 3,
+      "perspective": "Finansial",
+      "name": "Akurasi Stok Opname",
+      "supports_clinic_kpi": [
+        6
+      ],
+      "source": "Berita acara opname",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.15,
+      "explanation": "Item sesuai sistem ÷ item dihitung.",
+      "targets": [
+        0.99,
+        0.99,
+        0.99,
+        0.99
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U5",
+      "number": 4,
+      "perspective": "Finansial",
+      "name": "Laporan Stok Bulanan Tepat Waktu",
+      "supports_clinic_kpi": [
+        6
+      ],
+      "source": "Rekap laporan",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.1,
+      "explanation": "Laporan terkirim ≤ tanggal 5 bulan berikutnya ÷ bulan dalam TW.",
+      "targets": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U5",
+      "number": 5,
+      "perspective": "Finansial",
+      "name": "Kejadian Stok Kosong (Stockout)",
+      "supports_clinic_kpi": [
+        23,
+        1
+      ],
+      "source": "Log permintaan",
+      "uom": "Kasus",
+      "nature": "Per Periode",
+      "direction": "Lower",
+      "weight": 0.2,
+      "explanation": "Item BHP/produk kosong saat dibutuhkan.",
+      "targets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U5",
+      "number": 6,
+      "perspective": "Mutu, Keselamatan & Proses",
+      "name": "Produk Terverifikasi Izin Edar BPOM",
+      "supports_clinic_kpi": [
+        21
+      ],
+      "source": "Dokumen izin edar",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.15,
+      "explanation": "Produk dengan izin edar terverifikasi ÷ total produk.",
+      "targets": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U6",
+      "number": 1,
+      "perspective": "Finansial",
+      "name": "Pertumbuhan Pendapatan (YoY)",
+      "supports_clinic_kpi": [
+        2
+      ],
+      "source": "Laporan keuangan",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.15,
+      "explanation": "Dipantau & dilaporkan unit keuangan.",
+      "targets": [
+        0.1781,
+        0.1781,
+        0.1781,
+        0.1781
+      ],
+      "target_modes": [
+        "link",
+        "link",
+        "link",
+        "link"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U6",
+      "number": 2,
+      "perspective": "Finansial",
+      "name": "Margin Laba Bersih",
+      "supports_clinic_kpi": [
+        3
+      ],
+      "source": "Laporan laba rugi",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.2,
+      "explanation": "Laba bersih ÷ pendapatan total.",
+      "targets": [
+        0.15,
+        0.18,
+        0.18,
+        0.2
+      ],
+      "target_modes": [
+        "link",
+        "link",
+        "link",
+        "link"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U6",
+      "number": 3,
+      "perspective": "Finansial",
+      "name": "Laporan Keuangan Bulanan Tepat Waktu",
+      "supports_clinic_kpi": [
+        1,
+        3
+      ],
+      "source": "Rekap laporan",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.1,
+      "explanation": "Laporan terkirim ≤ tanggal 10 bulan berikutnya.",
+      "targets": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U6",
+      "number": 4,
+      "perspective": "Finansial",
+      "name": "Realisasi Belanja Operasional sesuai RAB",
+      "supports_clinic_kpi": [
+        3
+      ],
+      "source": "Laporan keuangan",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Lower",
+      "weight": 0.1,
+      "explanation": "Realisasi belanja ÷ RAB (maks. 100%).",
+      "targets": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "target_modes": [
+        "manual",
+        "manual",
+        "manual",
+        "manual"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U6",
+      "number": 5,
+      "perspective": "Mutu, Keselamatan & Proses",
+      "name": "Legalitas & Perizinan Aktif",
+      "supports_clinic_kpi": [
+        21
+      ],
+      "source": "Dokumen izin",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.15,
+      "explanation": "Izin klinik, STR/SIP yang berlaku ÷ yang wajib.",
+      "targets": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "target_modes": [
+        "link",
+        "link",
+        "link",
+        "link"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U6",
+      "number": 6,
+      "perspective": "Mutu, Keselamatan & Proses",
+      "name": "Ketersediaan Alat (Uptime)",
+      "supports_clinic_kpi": [
+        24
+      ],
+      "source": "Log perawatan alat",
+      "uom": "%",
+      "nature": "Per Periode",
+      "direction": "Higher",
+      "weight": 0.1,
+      "explanation": "Jam alat berfungsi ÷ jam operasional.",
+      "targets": [
+        0.98,
+        0.98,
+        0.98,
+        0.98
+      ],
+      "target_modes": [
+        "link",
+        "link",
+        "link",
+        "link"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U6",
+      "number": 7,
+      "perspective": "SDM & Pengembangan",
+      "name": "Jam Pelatihan per Tenaga Medis/Terapis",
+      "supports_clinic_kpi": [
+        25
+      ],
+      "source": "Sertifikat",
+      "uom": "Jam/orang",
+      "nature": "Kumulatif",
+      "direction": "Higher",
+      "weight": 0.1,
+      "explanation": "Koordinasi program pelatihan seluruh unit.",
+      "targets": [
+        6.0,
+        12.0,
+        18.0,
+        24.0
+      ],
+      "target_modes": [
+        "link",
+        "link",
+        "link",
+        "link"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    },
+    {
+      "unit_code": "U6",
+      "number": 8,
+      "perspective": "SDM & Pengembangan",
+      "name": "Turnover Karyawan",
+      "supports_clinic_kpi": [
+        27
+      ],
+      "source": "Data SDM",
+      "uom": "%",
+      "nature": "Kumulatif",
+      "direction": "Lower",
+      "weight": 0.1,
+      "explanation": "Karyawan keluar ÷ rata-rata karyawan.",
+      "targets": [
+        0.03,
+        0.05,
+        0.08,
+        0.1
+      ],
+      "target_modes": [
+        "link",
+        "link",
+        "link",
+        "link"
+      ],
+      "mutual_group": null,
+      "aggregation": "manual",
+      "is_example": false
+    }
+  ],
+  "individual_indicators": {
+    "non_medis": [
+      {
+        "number": 1,
+        "perspective": "Finansial",
+        "name": "Pendapatan dari Tawaran Treatment Beautician",
+        "supports_clinic_kpi": [
+          1
+        ],
+        "source": "POS (kode sumber: BEAUTICIAN)",
+        "uom": "Juta Rp",
+        "nature": "Kumulatif",
+        "direction": "Higher",
+        "explanation": "Treatment tambahan/lanjutan yang ditawarkan beautician dan diambil pasien, kumulatif dari awal tahun. Target = porsi beautician ini dari target unit.",
+        "target_modes": [
+          "share",
+          "share",
+          "share",
+          "share"
+        ],
+        "is_example": false,
+        "weight": 0.2,
+        "targets": [
+          26.6786,
+          55.6071,
+          87.75,
+          123.1071
+        ],
+        "qualification_scope": "non_medis"
+      },
+      {
+        "number": 2,
+        "perspective": "Finansial",
+        "name": "Pendapatan Tindakan Infus (delegasi dokter)",
+        "supports_clinic_kpi": [
+          1
+        ],
+        "source": "POS (kode sumber: INFUS)",
+        "uom": "Juta Rp",
+        "nature": "Kumulatif",
+        "direction": "Higher",
+        "explanation": "Tindakan infus yang dikerjakan beautician Perawat/Bidan atas resep dokter, kumulatif. Biaya konsultasi tetap milik dokter. Hanya untuk Perawat/Bidan.",
+        "target_modes": [
+          "share",
+          "share",
+          "share",
+          "share"
+        ],
+        "is_example": false,
+        "weight": 0.0,
+        "targets": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "qualification_scope": "non_medis"
+      },
+      {
+        "number": 3,
+        "perspective": "Finansial",
+        "name": "Konversi Tawaran Treatment Beautician",
+        "supports_clinic_kpi": [
+          1,
+          10
+        ],
+        "source": "POS / catatan terapis",
+        "uom": "%",
+        "nature": "Per Periode",
+        "direction": "Higher",
+        "explanation": "Pasien yang mengambil treatment tambahan/lanjutan ÷ pasien yang ditawari. Target sama dengan target unit.",
+        "target_modes": [
+          "link_unit",
+          "link_unit",
+          "link_unit",
+          "link_unit"
+        ],
+        "is_example": false,
+        "weight": 0.1,
+        "targets": [
+          0.25,
+          0.3,
+          0.3,
+          0.35
+        ],
+        "qualification_scope": "non_medis"
+      },
+      {
+        "number": 4,
+        "perspective": "Finansial",
+        "name": "Selisih Pemakaian BHP vs Standar",
+        "supports_clinic_kpi": [
+          6
+        ],
+        "source": "Kartu pemakaian BHP",
+        "uom": "%",
+        "nature": "Per Periode",
+        "direction": "Lower",
+        "explanation": "(Pemakaian aktual − standar) ÷ standar. Target sama dengan target unit.",
+        "target_modes": [
+          "link_unit",
+          "link_unit",
+          "link_unit",
+          "link_unit"
+        ],
+        "is_example": false,
+        "weight": 0.1,
+        "targets": [
+          0.05,
+          0.05,
+          0.05,
+          0.05
+        ],
+        "qualification_scope": "non_medis"
+      },
+      {
+        "number": 5,
+        "perspective": "Pelanggan & Pemasaran",
+        "name": "Kunjungan Treatment Ditangani",
+        "supports_clinic_kpi": [
+          8
+        ],
+        "source": "Sistem booking",
+        "uom": "Kunjungan",
+        "nature": "Kumulatif",
+        "direction": "Higher",
+        "explanation": "Kunjungan yang layanan utamanya treatment terapis, kumulatif. Target = porsi beautician ini dari target unit.",
+        "target_modes": [
+          "share",
+          "share",
+          "share",
+          "share"
+        ],
+        "is_example": false,
+        "weight": 0.1,
+        "targets": [
+          306.0,
+          638.6786,
+          971.3571,
+          1330.7143
+        ],
+        "qualification_scope": "non_medis"
+      },
+      {
+        "number": 6,
+        "perspective": "Pelanggan & Pemasaran",
+        "name": "Pasien Rebooking Sebelum Pulang",
+        "supports_clinic_kpi": [
+          10
+        ],
+        "source": "Sistem booking",
+        "uom": "%",
+        "nature": "Per Periode",
+        "direction": "Higher",
+        "explanation": "Pasien yang langsung menjadwalkan treatment berikutnya ÷ pasien ditangani. Target sama dengan target unit.",
+        "target_modes": [
+          "link_unit",
+          "link_unit",
+          "link_unit",
+          "link_unit"
+        ],
+        "is_example": false,
+        "weight": 0.1,
+        "targets": [
+          0.35,
+          0.4,
+          0.4,
+          0.45
+        ],
+        "qualification_scope": "non_medis"
+      },
+      {
+        "number": 7,
+        "perspective": "Pelanggan & Pemasaran",
+        "name": "Kepuasan Pasien Layanan Terapis",
+        "supports_clinic_kpi": [
+          13
+        ],
+        "source": "Survei",
+        "uom": "%",
+        "nature": "Per Periode",
+        "direction": "Higher",
+        "explanation": "Responden puas/sangat puas pada pertanyaan terapis. Target sama dengan target unit.",
+        "target_modes": [
+          "link_unit",
+          "link_unit",
+          "link_unit",
+          "link_unit"
+        ],
+        "is_example": false,
+        "weight": 0.1,
+        "targets": [
+          0.9,
+          0.9,
+          0.9,
+          0.9
+        ],
+        "qualification_scope": "non_medis"
+      },
+      {
+        "number": 8,
+        "perspective": "Pelanggan & Pemasaran",
+        "name": "Keluhan/Insiden akibat Tindakan Terapis",
+        "supports_clinic_kpi": [
+          18,
+          17
+        ],
+        "source": "Log keluhan & insiden",
+        "uom": "Kasus",
+        "nature": "Per Periode",
+        "direction": "Lower",
+        "explanation": "Keluhan/efek samping yang terbukti dari tindakan terapis. Target sama dengan target unit.",
+        "target_modes": [
+          "link_unit",
+          "link_unit",
+          "link_unit",
+          "link_unit"
+        ],
+        "is_example": false,
+        "weight": 0.1,
+        "targets": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "qualification_scope": "non_medis"
+      },
+      {
+        "number": 9,
+        "perspective": "Mutu, Keselamatan & Proses",
+        "name": "Kepatuhan SOP Sterilisasi & Kebersihan",
+        "supports_clinic_kpi": [
+          20
+        ],
+        "source": "Checklist audit",
+        "uom": "%",
+        "nature": "Per Periode",
+        "direction": "Higher",
+        "explanation": "Item checklist patuh ÷ item diaudit. Target sama dengan target unit.",
+        "target_modes": [
+          "link_unit",
+          "link_unit",
+          "link_unit",
+          "link_unit"
+        ],
+        "is_example": false,
+        "weight": 0.1,
+        "targets": [
+          0.95,
+          0.95,
+          1.0,
+          1.0
+        ],
+        "qualification_scope": "non_medis"
+      },
+      {
+        "number": 10,
+        "perspective": "Mutu, Keselamatan & Proses",
+        "name": "KTD pada Tindakan Infus",
+        "supports_clinic_kpi": [
+          18
+        ],
+        "source": "Laporan insiden",
+        "uom": "Kasus",
+        "nature": "Per Periode",
+        "direction": "Lower",
+        "explanation": "Reaksi/komplikasi infus yang butuh penanganan medis lanjutan. Hanya untuk Perawat/Bidan.",
+        "target_modes": [
+          "share",
+          "share",
+          "share",
+          "share"
+        ],
+        "is_example": false,
+        "weight": 0.0,
+        "targets": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "qualification_scope": "non_medis"
+      },
+      {
+        "number": 11,
+        "perspective": "Mutu, Keselamatan & Proses",
+        "name": "Kepatuhan SOP Infus (resep dokter & informed consent)",
+        "supports_clinic_kpi": [
+          19,
+          20
+        ],
+        "source": "Audit berkas infus",
+        "uom": "%",
+        "nature": "Per Periode",
+        "direction": "Higher",
+        "explanation": "Tindakan infus dengan resep dokter, informed consent, dan catatan pemantauan lengkap ÷ total tindakan infus. Hanya untuk Perawat/Bidan.",
+        "target_modes": [
+          "share",
+          "share",
+          "share",
+          "share"
+        ],
+        "is_example": false,
+        "weight": 0.0,
+        "targets": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "qualification_scope": "non_medis"
+      },
+      {
+        "number": 12,
+        "perspective": "SDM & Pengembangan",
+        "name": "Produktivitas Terapis",
+        "supports_clinic_kpi": [
+          26
+        ],
+        "source": "Sistem booking",
+        "uom": "Tindakan/hari",
+        "nature": "Per Periode",
+        "direction": "Higher",
+        "explanation": "Total tindakan ÷ (terapis × hari kerja). Target sama dengan target unit.",
+        "target_modes": [
+          "link_unit",
+          "link_unit",
+          "link_unit",
+          "link_unit"
+        ],
+        "is_example": false,
+        "weight": 0.1,
+        "targets": [
+          5.0,
+          5.0,
+          6.0,
+          6.0
+        ],
+        "qualification_scope": "non_medis"
+      }
+    ],
+    "perawat_bidan": [
+      {
+        "number": 1,
+        "perspective": "Finansial",
+        "name": "Pendapatan dari Tawaran Treatment Beautician",
+        "supports_clinic_kpi": [
+          1
+        ],
+        "source": "POS (kode sumber: BEAUTICIAN)",
+        "uom": "Juta Rp",
+        "nature": "Kumulatif",
+        "direction": "Higher",
+        "explanation": "Treatment tambahan/lanjutan yang ditawarkan beautician dan diambil pasien, kumulatif dari awal tahun. Target = porsi beautician ini dari target unit.",
+        "target_modes": [
+          "share",
+          "share",
+          "share",
+          "share"
+        ],
+        "is_example": false,
+        "weight": 0.15,
+        "targets": [
+          26.6786,
+          55.6071,
+          87.75,
+          123.1071
+        ],
+        "qualification_scope": "perawat_bidan"
+      },
+      {
+        "number": 2,
+        "perspective": "Finansial",
+        "name": "Pendapatan Tindakan Infus (delegasi dokter)",
+        "supports_clinic_kpi": [
+          1
+        ],
+        "source": "POS (kode sumber: INFUS)",
+        "uom": "Juta Rp",
+        "nature": "Kumulatif",
+        "direction": "Higher",
+        "explanation": "Tindakan infus yang dikerjakan beautician Perawat/Bidan atas resep dokter, kumulatif. Biaya konsultasi tetap milik dokter. Hanya untuk Perawat/Bidan.",
+        "target_modes": [
+          "share",
+          "share",
+          "share",
+          "share"
+        ],
+        "is_example": false,
+        "weight": 0.1,
+        "targets": [
+          16.5,
+          34.5,
+          54.5,
+          76.5
+        ],
+        "qualification_scope": "perawat_bidan"
+      },
+      {
+        "number": 3,
+        "perspective": "Finansial",
+        "name": "Konversi Tawaran Treatment Beautician",
+        "supports_clinic_kpi": [
+          1,
+          10
+        ],
+        "source": "POS / catatan terapis",
+        "uom": "%",
+        "nature": "Per Periode",
+        "direction": "Higher",
+        "explanation": "Pasien yang mengambil treatment tambahan/lanjutan ÷ pasien yang ditawari. Target sama dengan target unit.",
+        "target_modes": [
+          "link_unit",
+          "link_unit",
+          "link_unit",
+          "link_unit"
+        ],
+        "is_example": false,
+        "weight": 0.05,
+        "targets": [
+          0.25,
+          0.3,
+          0.3,
+          0.35
+        ],
+        "qualification_scope": "perawat_bidan"
+      },
+      {
+        "number": 4,
+        "perspective": "Finansial",
+        "name": "Selisih Pemakaian BHP vs Standar",
+        "supports_clinic_kpi": [
+          6
+        ],
+        "source": "Kartu pemakaian BHP",
+        "uom": "%",
+        "nature": "Per Periode",
+        "direction": "Lower",
+        "explanation": "(Pemakaian aktual − standar) ÷ standar. Target sama dengan target unit.",
+        "target_modes": [
+          "link_unit",
+          "link_unit",
+          "link_unit",
+          "link_unit"
+        ],
+        "is_example": false,
+        "weight": 0.05,
+        "targets": [
+          0.05,
+          0.05,
+          0.05,
+          0.05
+        ],
+        "qualification_scope": "perawat_bidan"
+      },
+      {
+        "number": 5,
+        "perspective": "Pelanggan & Pemasaran",
+        "name": "Kunjungan Treatment Ditangani",
+        "supports_clinic_kpi": [
+          8
+        ],
+        "source": "Sistem booking",
+        "uom": "Kunjungan",
+        "nature": "Kumulatif",
+        "direction": "Higher",
+        "explanation": "Kunjungan yang layanan utamanya treatment terapis, kumulatif. Target = porsi beautician ini dari target unit.",
+        "target_modes": [
+          "share",
+          "share",
+          "share",
+          "share"
+        ],
+        "is_example": false,
+        "weight": 0.1,
+        "targets": [
+          306.0,
+          638.6786,
+          971.3571,
+          1330.7143
+        ],
+        "qualification_scope": "perawat_bidan"
+      },
+      {
+        "number": 6,
+        "perspective": "Pelanggan & Pemasaran",
+        "name": "Pasien Rebooking Sebelum Pulang",
+        "supports_clinic_kpi": [
+          10
+        ],
+        "source": "Sistem booking",
+        "uom": "%",
+        "nature": "Per Periode",
+        "direction": "Higher",
+        "explanation": "Pasien yang langsung menjadwalkan treatment berikutnya ÷ pasien ditangani. Target sama dengan target unit.",
+        "target_modes": [
+          "link_unit",
+          "link_unit",
+          "link_unit",
+          "link_unit"
+        ],
+        "is_example": false,
+        "weight": 0.05,
+        "targets": [
+          0.35,
+          0.4,
+          0.4,
+          0.45
+        ],
+        "qualification_scope": "perawat_bidan"
+      },
+      {
+        "number": 7,
+        "perspective": "Pelanggan & Pemasaran",
+        "name": "Kepuasan Pasien Layanan Terapis",
+        "supports_clinic_kpi": [
+          13
+        ],
+        "source": "Survei",
+        "uom": "%",
+        "nature": "Per Periode",
+        "direction": "Higher",
+        "explanation": "Responden puas/sangat puas pada pertanyaan terapis. Target sama dengan target unit.",
+        "target_modes": [
+          "link_unit",
+          "link_unit",
+          "link_unit",
+          "link_unit"
+        ],
+        "is_example": false,
+        "weight": 0.1,
+        "targets": [
+          0.9,
+          0.9,
+          0.9,
+          0.9
+        ],
+        "qualification_scope": "perawat_bidan"
+      },
+      {
+        "number": 8,
+        "perspective": "Pelanggan & Pemasaran",
+        "name": "Keluhan/Insiden akibat Tindakan Terapis",
+        "supports_clinic_kpi": [
+          18,
+          17
+        ],
+        "source": "Log keluhan & insiden",
+        "uom": "Kasus",
+        "nature": "Per Periode",
+        "direction": "Lower",
+        "explanation": "Keluhan/efek samping yang terbukti dari tindakan terapis. Target sama dengan target unit.",
+        "target_modes": [
+          "link_unit",
+          "link_unit",
+          "link_unit",
+          "link_unit"
+        ],
+        "is_example": false,
+        "weight": 0.05,
+        "targets": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "qualification_scope": "perawat_bidan"
+      },
+      {
+        "number": 9,
+        "perspective": "Mutu, Keselamatan & Proses",
+        "name": "Kepatuhan SOP Sterilisasi & Kebersihan",
+        "supports_clinic_kpi": [
+          20
+        ],
+        "source": "Checklist audit",
+        "uom": "%",
+        "nature": "Per Periode",
+        "direction": "Higher",
+        "explanation": "Item checklist patuh ÷ item diaudit. Target sama dengan target unit.",
+        "target_modes": [
+          "link_unit",
+          "link_unit",
+          "link_unit",
+          "link_unit"
+        ],
+        "is_example": false,
+        "weight": 0.1,
+        "targets": [
+          0.95,
+          0.95,
+          1.0,
+          1.0
+        ],
+        "qualification_scope": "perawat_bidan"
+      },
+      {
+        "number": 10,
+        "perspective": "Mutu, Keselamatan & Proses",
+        "name": "KTD pada Tindakan Infus",
+        "supports_clinic_kpi": [
+          18
+        ],
+        "source": "Laporan insiden",
+        "uom": "Kasus",
+        "nature": "Per Periode",
+        "direction": "Lower",
+        "explanation": "Reaksi/komplikasi infus yang butuh penanganan medis lanjutan. Hanya untuk Perawat/Bidan.",
+        "target_modes": [
+          "share",
+          "share",
+          "share",
+          "share"
+        ],
+        "is_example": false,
+        "weight": 0.1,
+        "targets": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "qualification_scope": "perawat_bidan"
+      },
+      {
+        "number": 11,
+        "perspective": "Mutu, Keselamatan & Proses",
+        "name": "Kepatuhan SOP Infus (resep dokter & informed consent)",
+        "supports_clinic_kpi": [
+          19,
+          20
+        ],
+        "source": "Audit berkas infus",
+        "uom": "%",
+        "nature": "Per Periode",
+        "direction": "Higher",
+        "explanation": "Tindakan infus dengan resep dokter, informed consent, dan catatan pemantauan lengkap ÷ total tindakan infus. Hanya untuk Perawat/Bidan.",
+        "target_modes": [
+          "share",
+          "share",
+          "share",
+          "share"
+        ],
+        "is_example": false,
+        "weight": 0.1,
+        "targets": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "qualification_scope": "perawat_bidan"
+      },
+      {
+        "number": 12,
+        "perspective": "SDM & Pengembangan",
+        "name": "Produktivitas Terapis",
+        "supports_clinic_kpi": [
+          26
+        ],
+        "source": "Sistem booking",
+        "uom": "Tindakan/hari",
+        "nature": "Per Periode",
+        "direction": "Higher",
+        "explanation": "Total tindakan ÷ (terapis × hari kerja). Target sama dengan target unit.",
+        "target_modes": [
+          "link_unit",
+          "link_unit",
+          "link_unit",
+          "link_unit"
+        ],
+        "is_example": false,
+        "weight": 0.05,
+        "targets": [
+          5.0,
+          5.0,
+          6.0,
+          6.0
+        ],
+        "qualification_scope": "perawat_bidan"
+      }
+    ]
+  },
+  "distribution_shares": [
+    {
+      "clinic_kpi_number": 1,
+      "clinic_kpi_name": "Pendapatan Total Klinik",
+      "uom": "Juta Rp",
+      "shares": [
+        {
+          "unit_code": "U1",
+          "unit_indicator_number": 1,
+          "share_percent": 0.25,
+          "is_remainder": false
+        },
+        {
+          "unit_code": "U2",
+          "unit_indicator_number": 1,
+          "share_percent": 0.25,
+          "is_remainder": false,
+          "note": "Treatment Beautician"
+        },
+        {
+          "unit_code": "U2",
+          "unit_indicator_number": 2,
+          "share_percent": 0.1,
+          "is_remainder": false,
+          "note": "Tindakan Infus"
+        },
+        {
+          "unit_code": "U3",
+          "unit_indicator_number": 1,
+          "share_percent": 0.15,
+          "is_remainder": false
+        },
+        {
+          "unit_code": "U4",
+          "unit_indicator_number": 1,
+          "share_percent": null,
+          "is_remainder": true,
+          "note": "Sisa target klinik"
+        }
+      ]
+    },
+    {
+      "clinic_kpi_number": 8,
+      "clinic_kpi_name": "Jumlah Kunjungan Pasien",
+      "uom": "Kunjungan",
+      "shares": [
+        {
+          "unit_code": "U1",
+          "unit_indicator_number": 2,
+          "share_percent": 0.4,
+          "is_remainder": false
+        },
+        {
+          "unit_code": "U2",
+          "unit_indicator_number": 5,
+          "share_percent": null,
+          "is_remainder": true
+        }
+      ]
+    },
+    {
+      "clinic_kpi_number": 9,
+      "clinic_kpi_name": "Jumlah Pasien Baru",
+      "uom": "Orang",
+      "shares": [
+        {
+          "unit_code": "U3",
+          "unit_indicator_number": 5,
+          "share_percent": 0.4,
+          "is_remainder": false
+        },
+        {
+          "unit_code": "U4",
+          "unit_indicator_number": 3,
+          "share_percent": null,
+          "is_remainder": true
+        }
+      ]
+    },
+    {
+      "clinic_kpi_number": 15,
+      "clinic_kpi_name": "Ulasan Baru di Google",
+      "uom": "Ulasan",
+      "shares": [
+        {
+          "unit_code": "U3",
+          "unit_indicator_number": 8,
+          "share_percent": 0.5,
+          "is_remainder": false
+        },
+        {
+          "unit_code": "U4",
+          "unit_indicator_number": 8,
+          "share_percent": null,
+          "is_remainder": true
+        }
+      ]
+    },
+    {
+      "clinic_kpi_number": 28,
+      "clinic_kpi_name": "Layanan/Treatment Baru Diluncurkan",
+      "uom": "Jumlah",
+      "shares": [
+        {
+          "unit_code": "U1",
+          "unit_indicator_number": 9,
+          "manual_targets": [
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "unit_code": "U2",
+          "unit_indicator_number": 13,
+          "manual_targets": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "beautician_distribution": {
+    "treatment_target_factor_perawat_bidan": 0.9,
+    "treatment_target_factor_non_medis": 1.0,
+    "infus_target_weight_perawat_bidan": 1.0,
+    "infus_target_weight_non_medis": 0.0,
+    "note": "Perawat/Bidan mendapat faktor 0.9 untuk treatment agar beban seimbang dengan target tindakan infus."
+  },
+  "reward": {
+    "parameters": {
+      "bonus_percent_revenue": 0.02,
+      "bonus_percent_excess": 0.1,
+      "min_unit_score": 1.0,
+      "partial_share_factor": 0.5,
+      "predicate_factors": {
+        "Sangat Baik": 1.0,
+        "Baik": 0.75,
+        "Cukup": 0.5,
+        "Kurang": 0.0
+      }
+    },
+    "positions": [
+      {
+        "code": "DOKTER",
+        "title": "Dokter Pelaksana",
+        "unit_code": "U1",
+        "qualification": null,
+        "allowance_cap_idr": 3000000,
+        "bonus_points": 3.0
+      },
+      {
+        "code": "BEAUTICIAN_NM",
+        "title": "Beautician (Non-medis)",
+        "unit_code": "U2",
+        "qualification": "non_medis",
+        "allowance_cap_idr": 1500000,
+        "bonus_points": 2.0
+      },
+      {
+        "code": "BEAUTICIAN_PB",
+        "title": "Beautician (Perawat/Bidan)",
+        "unit_code": "U2",
+        "qualification": "perawat_bidan",
+        "allowance_cap_idr": 2250000,
+        "bonus_points": 2.5
+      },
+      {
+        "code": "FRONT_OFFICE",
+        "title": "Admin Front Office & Kasir",
+        "unit_code": "U3",
+        "qualification": null,
+        "allowance_cap_idr": 1000000,
+        "bonus_points": 1.5
+      },
+      {
+        "code": "MARKETING",
+        "title": "Marketing & CS Online",
+        "unit_code": "U4",
+        "qualification": null,
+        "allowance_cap_idr": 1500000,
+        "bonus_points": 2.0
+      },
+      {
+        "code": "FARMASI",
+        "title": "Staf Farmasi & Gudang",
+        "unit_code": "U5",
+        "qualification": null,
+        "allowance_cap_idr": 1000000,
+        "bonus_points": 1.5
+      },
+      {
+        "code": "KEUANGAN",
+        "title": "Staf Keuangan, SDM & Umum",
+        "unit_code": "U6",
+        "qualification": null,
+        "allowance_cap_idr": 1000000,
+        "bonus_points": 1.5
+      }
+    ],
+    "rules": [
+      "Penilaian dan pembayaran reward dilakukan per triwulan setelah laporan KPI ditetapkan oleh Dokter Penanggung Jawab.",
+      "Tunjangan kinerja dibayar sesuai predikat masing-masing, walaupun target klinik belum tercapai.",
+      "Bonus tim cair penuh jika pendapatan klinik mencapai target DAN semua unit mencapai skor minimal; cair sebagian jika hanya pendapatan yang tercapai; tidak cair jika pendapatan di bawah target.",
+      "Karyawan dengan predikat 'Kurang' tidak mendapat tunjangan kinerja maupun bagian bonus tim.",
+      "Beautician Perawat/Bidan yang mengalami KTD pada tindakan infus di triwulan dinilai otomatis kehilangan tunjangan kinerja dan bagian bonus tim (faktor = 0).",
+      "Disarankan: unit yang mengalami KTD serius atau pelanggaran SOP berat pada triwulan tersebut kehilangan hak bonus tim, setelah ditinjau Dokter Penanggung Jawab.",
+      "Plafon, poin, dan persentase bonus adalah CONTOH dan perlu ditetapkan pemilik klinik sesuai kemampuan keuangan."
+    ]
+  }
+}

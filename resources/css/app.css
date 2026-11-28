@@ -1,0 +1,710 @@
+@import 'tailwindcss';
+@import './public-responsive.css';
+
+[x-cloak] {
+  display: none !important;
+}
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
+
+@theme {
+  /*
+   * ==========================================================================
+   * 1. BRAND TYPOGRAPHY (Guide §6.1)
+   * - Display / Editorial: Cormorant Garamond (H1/H2 editorial headline & tier names)
+   * - UI / Operational / Sans: Plus Jakarta Sans (controls, tables, labels, body)
+   * ==========================================================================
+   */
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-mono: 'Plus Jakarta Sans', system-ui, sans-serif;
+
+  /*
+   * ==========================================================================
+   * 2. SEMANTIC DESIGN TOKENS (Guide §13.1 - "Catatan Klinis seperti Majalah")
+   * ==========================================================================
+   */
+  /* Surfaces */
+  --color-surface: #FEFBF2;         /* Warm Ivory Paper Canvas */
+  --color-surface-raised: #FFFFFF;  /* Pure White: Input fields, admin tables, overlays */
+  --color-surface-muted: #F5F1E6;   /* Muted Ivory: Bands, admin sidebar, product backdrops */
+  --color-surface-subtle: #F5F1E6;  /* Semantic alias for Muted Ivory surface */
+  --color-surface-inverse: #1F3D57; /* Deep Navy: Member cards, footer, POS total banner */
+
+  /* Text & Inks */
+  --color-text-primary: #1F3D57;    /* Deep Navy Primary Ink */
+  --color-foreground: #1F3D57;      /* Semantic alias for Primary Ink */
+  --color-text-secondary: #4A6074;  /* Desaturated Navy (6.3:1 contrast) */
+  --color-text-tertiary: #6B6046;   /* Dark Warm Taupe (6.0:1 contrast) */
+  --color-text-muted: #4A6074;      /* Accessible secondary ink alias (6.3:1 contrast) */
+  --color-text-inverse: #FEFBF2;    /* Warm Ivory text on dark surfaces */
+  --color-text-link: #2C5070;       /* Slate Blue interactive link */
+  --color-focus: #2C5070;           /* Slate Blue keyboard focus ring */
+
+  /* Direct Semantic Utility Tokens (Guides §13.1 & §17.1: enables text-primary, text-secondary, text-muted, text-on-dark, etc.) */
+  --color-primary: #1F3D57;
+  --color-secondary: #4A6074;
+  --color-tertiary: #6B6046;
+  --color-muted: #4A6074;
+  --color-on-dark: #FEFBF2;           /* Primary text on dark surfaces (10.89:1) */
+  --color-on-dark-secondary: #D9DEE4; /* Secondary text on dark surfaces (8.33:1) */
+  --color-on-dark-tertiary: #B8C4D0;  /* Tertiary text on dark surfaces (6.36:1) */
+
+  /* On-Dark Semantic Tokens (Guide §17.1 - Approved High-Contrast Inks on Dark Surfaces) */
+  --color-text-on-dark: #FEFBF2;           /* Primary text on dark surfaces (10.89:1) */
+  --color-text-on-dark-secondary: #D9DEE4; /* Secondary text on dark surfaces (8.33:1) */
+  --color-text-on-dark-tertiary: #B8C4D0;  /* Tertiary text on dark surfaces (6.36:1) */
+  --color-border-on-dark: #8EA3B8;         /* Control borders & dividers on dark (4.34:1) */
+
+  /* Borders & Hairlines */
+  --color-border: #CFC7B0;          /* Default border & divide-border alias */
+  --color-border-subtle: #E7E1D0;   /* Hairline dividers, subtle card boundaries */
+  --color-border-default: #CFC7B0;  /* Standard container borders, table header divider */
+  --color-border-control: #908361;  /* Input & control borders (>=3:1 contrast) */
+  --color-border-strong: #1F3D57;   /* Selected item borders, active indicator, focus */
+  --color-border-focus: #2C5070;    /* Focus border alias */
+
+  /* Brand Colors */
+  --color-brand-primary: #1F3D57;       /* Deep Navy */
+  --color-brand-primary-hover: #2C5070; /* Slate Blue hover */
+  --color-brand-secondary: #2C5070;     /* Slate Blue secondary */
+
+  /* Conversion Accent (Peach Stabilo - Text on top is ALWAYS Deep Navy) */
+  --color-accent: #F7AD8E;              /* Soft Peach Accent */
+  --color-accent-hover: #F29571;        /* Slightly deeper peach hover */
+  --color-accent-subtle: #FDE9DF;       /* Notification badge & soft highlight */
+  --color-brand-accent: #F7AD8E;        /* Semantic alias for component safety */
+  --color-brand-accent-hover: #F29571;  /* Semantic alias for component safety */
+
+  /* Membership Tier Tokens (Bronze / Silver / Gold) */
+  --color-tier-gold: #908361;           /* Warm Antique Gold / Olive Taupe */
+  --color-tier-silver: #8A96A3;         /* Brushed Clinical Silver */
+  --color-tier-bronze: #B5502A;         /* Warm Copper Bronze */
+
+  /* Selection & Information Tint */
+  --color-selection: #ECEDF6;       /* Lavender row selection tint / info subtle */
+  --color-info-subtle: #ECEDF6;     /* Soft Lavender background */
+  --color-info-solid: #9299CB;      /* Periwinkle solid (non-text icons) */
+
+  /* Status Colors */
+  --color-success: #2F6B4F;         /* Dark Forest Green */
+  --color-success-subtle: #E6F1EA;  /* Light Green tint */
+  --color-warning: #8A5A00;         /* Warm Dark Amber */
+  --color-warning-subtle: #FBF0D9;  /* Light Amber tint */
+  --color-danger: #A63D3D;          /* Deep Crimson Red */
+  --color-danger-subtle: #F8E5E3;   /* Light Crimson tint */
+
+  /* Status Colors Semantic Aliases (Cross-component compatibility) */
+  --color-surface-success: #E6F1EA;
+  --color-status-success: #2F6B4F;
+  --color-text-success: #2F6B4F;
+  --color-border-success: #2F6B4F4D;
+  --color-surface-warning: #FBF0D9;
+  --color-status-warning: #8A5A00;
+  --color-text-warning: #8A5A00;
+  --color-border-warning: #8A5A004D;
+  --color-surface-danger: #F8E5E3;
+  --color-status-danger: #A63D3D;
+  --color-text-danger: #A63D3D;
+  --color-border-danger: #A63D3D4D;
+  --color-surface-info: #ECEDF6;
+  --color-status-info: #1F3D57;
+  --color-text-info: #1F3D57;
+  --color-border-info: #9299CB4D;
+
+  /* Third-party / Channel Colors */
+  --color-whatsapp: #25D366;        /* Official WhatsApp Brand Green */
+  --color-whatsapp-hover: #20BA5A;  /* WhatsApp Hover */
+
+  /*
+   * ==========================================================================
+   * 3. DIMENSIONS, SHADOW & TRANSITIONS (Guide §13.2 & Anti-AI-Slop §4)
+   * ==========================================================================
+   */
+  /* Radius: strict scale (4px, 8px, 12px, full) */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  /* Single permitted shadow (Guide §8: ONLY for floating overlays) */
+  --shadow-overlay: 0 12px 32px -4px rgba(31, 61, 87, 0.12), 0 4px 12px -2px rgba(31, 61, 87, 0.08);
+  --shadow-card: none;
+  --shadow-2xs: none;
+  --shadow-3xs: none;
+
+  /* Functional Durations (Guide §10: 120ms - 240ms) */
+  --duration-fast: 120ms;
+  --duration-base: 180ms;
+  --duration-slow: 240ms;
+
+  /* Z-Index Hierarchy (Guide §13.2) */
+  --z-base: 0;
+  --z-sticky: 10;
+  --z-dropdown: 20;
+  --z-drawer: 30;
+  --z-modal: 40;
+  --z-toast: 50;
+
+}
+
+/* Base Styles & Accessibility (Guide §11 & §13) */
+html {
+  scroll-behavior: smooth;
+  height: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background-color: var(--color-surface, #FEFBF2);
+  color: var(--color-text-primary, #1F3D57);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100%;
+  overflow-x: clip;
+}
+
+/* Global Accessible Focus Ring (Guide §11) */
+:focus-visible {
+  outline: 2px solid var(--color-brand-secondary, #2C5070);
+  outline-offset: 2px;
+}
+
+/* Global Accessible Input Placeholder (Guide §11 & WCAG >= 4.5:1, No opacity dimming) */
+::placeholder {
+  color: var(--color-text-tertiary, #6B6046);
+  opacity: 1;
+}
+
+/* Global: Hide browser native number input spin buttons (direct typing only) */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+/*
+ * Dark / Inverse Surface Context (Guide §17.2 Poin 1)
+ * Automatically remaps semantic text & border tokens when inside dark containers
+ * so child components stay accessible without hardcoding classes on each child.
+ */
+.surface-dark,
+[data-surface="dark"],
+.bg-surface-inverse {
+  color: var(--color-text-on-dark, #FEFBF2);
+  --color-text-primary: var(--color-text-on-dark, #FEFBF2);
+  --color-text-secondary: var(--color-text-on-dark-secondary, #D9DEE4);
+  --color-text-tertiary: var(--color-text-on-dark-tertiary, #B8C4D0);
+  --color-border-default: var(--color-border-on-dark, #8EA3B8);
+  --color-border-subtle: rgba(142, 163, 184, 0.35);
+}
+
+.surface-dark :focus-visible,
+[data-surface="dark"] :focus-visible,
+.bg-surface-inverse :focus-visible {
+  outline-color: var(--color-accent, #F7AD8E);
+}
+
+/* Skip link component for keyboard users */
+.skip-link {
+  position: absolute;
+  top: -9999px;
+  left: 1rem;
+  z-index: 100;
+  padding: 0.625rem 1.25rem;
+  background-color: var(--color-surface-inverse, #1F3D57);
+  color: var(--color-text-inverse, #FEFBF2);
+  font-size: 0.875rem;
+  font-weight: 600;
+  border-radius: var(--radius-sm, 4px);
+  text-decoration: none;
+  border: 1px solid var(--color-accent, #F7AD8E);
+}
+
+.skip-link:focus-visible {
+  top: 1rem;
+}
+
+/* Respect user preferences for reduced motion (Guide §10 & §11) */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+/* IDs, prices and operational figures stay aligned without adding a third font. */
+.font-mono,
+code,
+kbd,
+samp,
+pre {
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ==========================================================================
+   Premium Custom Scrollbars (Modern, Sleek, No Chunky Windows Arrows)
+   ========================================================================== */
+
+/* Remove default Windows scrollbar buttons/arrows */
+*::-webkit-scrollbar-button,
+::-webkit-scrollbar-button,
+::-webkit-scrollbar-button:single-button,
+::-webkit-scrollbar-button:vertical:decrement,
+::-webkit-scrollbar-button:vertical:increment,
+::-webkit-scrollbar-button:horizontal:decrement,
+::-webkit-scrollbar-button:horizontal:increment,
+::-webkit-scrollbar-button:start:decrement,
+::-webkit-scrollbar-button:end:increment {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  background: transparent !important;
+  border: none !important;
+}
+
+/* Global Default Scrollbar (Light / Neutral) */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(144, 131, 97, 0.32);
+  border-radius: 9999px;
+  transition: background-color 0.2s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(44, 80, 112, 0.65);
+}
+
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+/* Firefox standard scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(144, 131, 97, 0.35) transparent;
+}
+
+/* Dedicated Dark Container Scrollbars (Admin Sidebar & Dark Surfaces) */
+.custom-scrollbar-dark,
+.scrollbar-dark,
+[data-surface="dark"],
+[data-surface="dark"] *,
+aside.bg-surface-inverse,
+aside.bg-surface-inverse * {
+  scrollbar-color: rgba(247, 173, 142, 0.35) transparent;
+}
+
+.custom-scrollbar-dark::-webkit-scrollbar,
+.scrollbar-dark::-webkit-scrollbar,
+[data-surface="dark"] *::-webkit-scrollbar,
+aside.bg-surface-inverse *::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.custom-scrollbar-dark::-webkit-scrollbar-track,
+.scrollbar-dark::-webkit-scrollbar-track,
+[data-surface="dark"] *::-webkit-scrollbar-track,
+aside.bg-surface-inverse *::-webkit-scrollbar-track {
+  background: transparent !important;
+}
+
+.custom-scrollbar-dark::-webkit-scrollbar-thumb,
+.scrollbar-dark::-webkit-scrollbar-thumb,
+[data-surface="dark"] *::-webkit-scrollbar-thumb,
+aside.bg-surface-inverse *::-webkit-scrollbar-thumb {
+  background: rgba(247, 173, 142, 0.28) !important;
+  border-radius: 9999px !important;
+}
+
+.custom-scrollbar-dark::-webkit-scrollbar-thumb:hover,
+.scrollbar-dark::-webkit-scrollbar-thumb:hover,
+[data-surface="dark"] *::-webkit-scrollbar-thumb:hover,
+aside.bg-surface-inverse *::-webkit-scrollbar-thumb:hover {
+  background: rgba(247, 173, 142, 0.65) !important;
+}
+
+.custom-scrollbar-dark::-webkit-scrollbar-button,
+.scrollbar-dark::-webkit-scrollbar-button,
+[data-surface="dark"] *::-webkit-scrollbar-button,
+aside.bg-surface-inverse *::-webkit-scrollbar-button {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  background: transparent !important;
+}
+
+/* Light / Subtle Scrollbar Utility */
+.custom-scrollbar,
+.scrollbar-light {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(144, 131, 97, 0.35) transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar,
+.scrollbar-light::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track,
+.scrollbar-light::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb,
+.scrollbar-light::-webkit-scrollbar-thumb {
+  background: rgba(144, 131, 97, 0.35);
+  border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover,
+.scrollbar-light::-webkit-scrollbar-thumb:hover {
+  background: rgba(77, 118, 156, 0.7);
+}
+
+/* Utility to completely hide scrollbar while preserving scroll behavior */
+.no-scrollbar,
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar,
+.scrollbar-none::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+/* ==========================================================================
+   Luxury System-wide Select & Dropdown Styling (Token-Driven)
+   ========================================================================== */
+.custom-select-wrapper { position: relative; width: 100%; }
+select.custom-select-native {
+  position: absolute !important; width: 1px !important; height: 1px !important; overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important; clip-path: inset(50%) !important; white-space: nowrap !important;
+  border: 0 !important; padding: 0 !important; opacity: 0 !important; pointer-events: none !important;
+}
+.custom-select-trigger {
+  display: flex; min-height: 2.5rem; width: 100%; align-items: center; justify-content: space-between; gap: .75rem;
+  border: 1px solid var(--color-border-control); border-radius: var(--radius-md); background: var(--color-surface-raised); padding: .5rem .75rem;
+  color: var(--color-text-primary); cursor: pointer; font: inherit; font-size: .8125rem; font-weight: 500; text-align: left; transition: border-color var(--duration-fast) ease-out, background-color var(--duration-fast) ease-out;
+}
+.custom-select-trigger:hover, .custom-select-wrapper.is-open .custom-select-trigger { border-color: var(--color-border-strong); background: var(--color-surface-raised); }
+.custom-select-trigger:focus-visible { outline: none; border-color: var(--color-border-strong); box-shadow: 0 0 0 2px var(--color-focus); }
+.custom-select-trigger.is-placeholder { color: var(--color-text-tertiary); }
+.custom-select-trigger:disabled { cursor: not-allowed; border-color: var(--color-border-subtle); background: var(--color-surface-muted); color: var(--color-text-tertiary); opacity: .7; }
+.custom-select-chevron { display: inline-flex; flex: none; color: var(--color-text-secondary); transition: transform var(--duration-fast) ease; }
+.custom-select-chevron svg { width: 1rem; height: 1rem; }
+.custom-select-wrapper.is-open .custom-select-chevron { transform: rotate(180deg); }
+.custom-select-panel {
+  position: absolute; top: calc(100% + .375rem); left: 0; z-index: 80; display: none; width: 100%; max-height: 16rem; overflow-y: auto;
+  border: 1px solid var(--color-border-default); border-radius: var(--radius-md); background: var(--color-surface-raised); padding: .375rem; box-shadow: var(--shadow-overlay);
+}
+.custom-select-wrapper.is-open .custom-select-panel { display: grid; gap: .125rem; animation: custom-select-in .14s ease-out; }
+.custom-select-option { width: 100%; border: 0; border-radius: var(--radius-sm); background: transparent; padding: .5rem .75rem; color: var(--color-text-primary); cursor: pointer; font: inherit; font-size: .75rem; font-weight: 500; text-align: left; transition: background-color var(--duration-fast) ease, color var(--duration-fast) ease; }
+.custom-select-option:hover, .custom-select-option:focus-visible { outline: none; background: var(--color-surface-muted); color: var(--color-brand-primary); }
+.custom-select-option.is-selected { background: var(--color-brand-primary); color: var(--color-text-inverse); font-weight: 600; }
+.custom-select-option:disabled { cursor: not-allowed; color: var(--color-text-tertiary); opacity: 0.5; }
+@keyframes custom-select-in { from { opacity: 0; transform: translateY(-.25rem); } to { opacity: 1; transform: translateY(0); } }
+select:not(.has-custom-icon):not([multiple]) {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%232C5070' stroke-width='2'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M19 9l-7 7-7-7'%3E%3C/path%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  background-size: 1rem 1rem;
+  padding-right: 2.25rem !important;
+  cursor: pointer;
+}
+
+select {
+  min-height: 2.5rem;
+  border-radius: var(--radius-md);
+  border-color: var(--color-border-control);
+  background-color: var(--color-surface-raised);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  transition: border-color var(--duration-fast) ease-out, background-color var(--duration-fast) ease-out;
+}
+
+select:hover {
+  border-color: var(--color-border-strong);
+  background-color: var(--color-surface-raised);
+}
+
+select:focus {
+  outline: none;
+  border-color: var(--color-border-strong);
+  box-shadow: 0 0 0 2px var(--color-focus);
+  background-color: var(--color-surface-raised);
+}
+
+select:disabled {
+  cursor: not-allowed;
+  border-color: var(--color-border-subtle);
+  background-color: var(--color-surface-muted);
+  color: var(--color-text-tertiary);
+  opacity: 0.7;
+}
+
+select[multiple] {
+  min-height: 7rem;
+  padding: 0.625rem 0.75rem;
+  background-image: none;
+}
+
+select option:checked {
+  background: var(--color-selection) linear-gradient(0deg, var(--color-selection) 0%, var(--color-selection) 100%);
+  color: var(--color-brand-primary);
+  font-weight: 700;
+}
+
+select optgroup {
+  color: var(--color-text-secondary);
+  font-weight: 700;
+}
+
+select option {
+  background-color: var(--color-surface-raised);
+  color: var(--color-text-primary);
+  padding: 0.625rem 0.75rem;
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+/* Micro-animations */
+@keyframes subtle-float {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes pop-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+
+  70% {
+    transform: scale(1.05);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes pulse-soft {
+
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.85;
+    transform: scale(1.02);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-float {
+  animation: subtle-float 4s ease-in-out infinite;
+}
+
+.animate-pop-in {
+  animation: pop-in 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 2.5s ease-in-out infinite;
+}
+
+.animate-shimmer {
+  background-size: 200% auto;
+  animation: shimmer 3s linear infinite;
+}
+
+/* Functional UI utilities (Guide §4 Anti-AI-slop: solid surfaces, no gratuitous gradients) */
+
+/* Hero Carousel Horizontal Directional Slide Animations */
+@keyframes heroSlideInRight {
+  0% {
+    transform: translate3d(100%, 0, 0);
+    opacity: 0.5;
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+}
+
+@keyframes heroSlideOutLeft {
+  0% {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(-100%, 0, 0);
+    opacity: 0.5;
+  }
+}
+
+@keyframes heroSlideInLeft {
+  0% {
+    transform: translate3d(-100%, 0, 0);
+    opacity: 0.5;
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+}
+
+@keyframes heroSlideOutRight {
+  0% {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(100%, 0, 0);
+    opacity: 0.5;
+  }
+}
+
+.hero-slide-in-right {
+  animation: heroSlideInRight 650ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  will-change: transform, opacity;
+  backface-visibility: hidden;
+}
+
+.hero-slide-out-left {
+  animation: heroSlideOutLeft 650ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  will-change: transform, opacity;
+  backface-visibility: hidden;
+}
+
+.hero-slide-in-left {
+  animation: heroSlideInLeft 650ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  will-change: transform, opacity;
+  backface-visibility: hidden;
+}
+
+.hero-slide-out-right {
+  animation: heroSlideOutRight 650ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  will-change: transform, opacity;
+  backface-visibility: hidden;
+}
+
+/*
+ * ==========================================================================
+ * 9. CLINICAL EDITORIAL LAZY LOADING & SKELETON SYSTEM
+ * ==========================================================================
+ */
+@keyframes editorialSkeletonPulse {
+  0%, 100% {
+    background-color: var(--color-surface-muted);
+  }
+  50% {
+    background-color: var(--color-border-subtle);
+  }
+}
+
+.lazy-skeleton,
+*:has(> img[data-lazy-state="loading"]) {
+  background-color: var(--color-surface-muted);
+  animation: editorialSkeletonPulse 1.8s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+img[loading="lazy"] {
+  transition: opacity var(--duration-base) ease-out;
+}
+
+img[data-lazy-state="loading"] {
+  opacity: 0;
+}
+
+img[data-lazy-state="loaded"] {
+  opacity: 1;
+}
+
+[data-lazy-section] {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 320px;
+  transition: opacity var(--duration-slow) ease-out;
+}
+
+[data-lazy-section][data-lazy-visible="false"] {
+  opacity: 0;
+}
+
+[data-lazy-section][data-lazy-visible="true"] {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lazy-skeleton,
+  *:has(> img[data-lazy-state="loading"]) {
+    animation: none;
+  }
+  img[loading="lazy"],
+  [data-lazy-section] {
+    transition: none !important;
+  }
+  img[data-lazy-state="loading"],
+  [data-lazy-section][data-lazy-visible="false"] {
+    opacity: 1 !important;
+  }
+}

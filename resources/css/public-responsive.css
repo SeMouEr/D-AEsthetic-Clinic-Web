@@ -1,0 +1,74 @@
+/* Public shell: content-driven breakpoints; tablet uses the compact navigation. */
+.public-header a, .public-header button { min-height: 2.75rem; }
+.public-header nav[aria-label="Navigasi utama"] a { display: flex; align-items: center; }
+.public-header > div:first-child a { white-space: nowrap; }
+.public-footer {
+    --footer-bottom-space: 2rem;
+    overflow-wrap: anywhere;
+    padding-bottom: calc(var(--footer-bottom-space) + env(safe-area-inset-bottom, 0px));
+}
+.public-footer a { min-height: 0; }
+.public-footer li > a { display: inline-flex; align-items: center; }
+.public-footer svg { flex-shrink: 0; }
+
+/* Hero section: maintain full-bleed slider height across mobile, tablet, and desktop */
+.public-hero {
+    min-height: 580px;
+    min-height: max(560px, calc(100svh - 100px));
+    min-height: max(560px, calc(100dvh - 100px));
+    padding-block: 0;
+}
+@media (min-width: 640px) {
+    .public-hero {
+        min-height: max(620px, calc(100svh - 110px));
+        min-height: max(620px, calc(100dvh - 110px));
+        padding-block: 0;
+    }
+}
+@media (min-width: 1024px) {
+    .public-hero {
+        min-height: min(52rem, max(680px, calc(100dvh - 116px)));
+        padding-block: 0;
+    }
+}
+
+/* Section and card spacing have one source of truth, independent of image sizes. */
+.about-page-main {
+    --about-section-gap: 2rem;
+    --about-card-gap: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: var(--about-section-gap);
+}
+.about-page-main > section { margin-block: 0; min-width: 0; }
+.about-page-main :is(.grid, .flex) > * { min-width: 0; }
+.about-values-grid, .about-facility-grid, .about-beautician-grid { gap: var(--about-card-gap); }
+.about-section-heading { margin-bottom: 1.5rem; }
+.about-page p, .about-page li { line-height: 1.65; }
+.about-page :is(p, li).text-xs { font-size: .8125rem; }
+.about-page a, .about-page h1, .about-page h2, .about-page h3 { overflow-wrap: anywhere; }
+.about-page a.group { height: auto; min-height: 2.5rem; }
+.about-doctor-portrait { width: 100%; max-width: 28rem; margin-inline: auto; }
+.about-profile-media { aspect-ratio: 4 / 3; }
+.about-profile-media > img { object-position: center 25%; }
+.about-beautician-grid { display: flex; flex-wrap: wrap; justify-content: center; }
+.about-beautician-card { width: calc((100% - var(--about-card-gap)) / 2); max-width: 20rem; min-width: 0; display: flex; flex-direction: column; }
+.about-beautician-media { width: 100%; aspect-ratio: 3 / 4; flex: none; position: relative; }
+.about-beautician-media > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%; }
+.about-social-links a { overflow-wrap: anywhere; }
+
+@media (min-width: 640px) {
+    .public-footer { --footer-bottom-space: 3rem; }
+    .about-page-main { --about-section-gap: 3.5rem; --about-card-gap: 1.25rem; }
+    .about-section-heading { margin-bottom: 2rem; }
+    .about-profile-media { aspect-ratio: 3 / 4; }
+    .about-profile-media > img { object-position: center 35%; }
+    .about-beautician-card { width: calc((100% - var(--about-card-gap)) / 2); max-width: 20rem; }
+    .about-location-actions > * { flex: 0 0 auto; min-width: 10rem; }
+}
+@media (min-width: 1024px) {
+    .about-beautician-card { width: calc((100% - (var(--about-card-gap) * 3)) / 4); max-width: 20rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .public-header *, .about-page * { scroll-behavior: auto; transition: none; }
+}

@@ -1,0 +1,27 @@
+{
+    "compilerOptions": {
+        "target": "ES2022",
+        "module": "ESNext",
+        "moduleResolution": "bundler",
+        "allowJs": true,
+        "checkJs": false,
+        "types": ["node"],
+        "baseUrl": ".",
+        "paths": {
+            "@/*": ["resources/js/*"]
+        }
+    },
+    "include": [
+        "resources/js/**/*.js",
+        "tests/e2e/**/*.js",
+        "playwright.config.js",
+        "vite.config.js"
+    ],
+    "exclude": [
+        "node_modules",
+        "vendor",
+        "public/build",
+        "storage"
+    ]
+}
+
