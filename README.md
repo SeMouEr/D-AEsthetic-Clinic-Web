@@ -1,19 +1,19 @@
 # D'AEsthetic Clinic by dr. Eny
 ### Sistem Informasi Manajemen Klinik & Portal Pelanggan Terintegrasi
 
-[![Laravel](https://img.shields.io/badge/Laravel-12.x-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com)
+[![Laravel](https://img.shields.io/badge/Laravel-13.x-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.x-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com)
 [![Alpine.js](https://img.shields.io/badge/Alpine.js-3.x-8BC0D0?style=for-the-badge&logo=alpine.js&logoColor=white)](https://alpinejs.dev)
-[![Vite](https://img.shields.io/badge/Vite-6.x-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev)
-[![Status](https://img.shields.io/badge/Status-Complete_Prototype-102A43?style=for-the-badge)](./Implementation%20Plan/README.md)
+[![Vite](https://img.shields.io/badge/Vite-8.x-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev)
+[![Status](https://img.shields.io/badge/Status-Production_Ready-102A43?style=for-the-badge)](#)
 
 ---
 
 ## 📌 Tentang Proyek
 
-**D'AEsthetic Clinic by dr. Eny** adalah platform web terpadu yang dirancang untuk mengelola operasional klinik estetika kecantikan medis secara modern, elegan, dan efisien. Sistem ini mencakup *end-to-end customer journey* mulai dari eksplorasi layanan kecantikan, reservasi jadwal *multi-step appointment*, keanggotaan loyalitas (*loyalty tiers & points*), hingga konsol operasional klinik untuk staf resepsionis/admin dan analitik eksekutif untuk dokter/owner.
+**D'AEsthetic Clinic by dr. Eny** adalah platform web terpadu yang dirancang untuk mengelola operasional klinik estetika kecantikan medis secara modern, elegan, dan efisien. Sistem ini mencakup *end-to-end customer journey* mulai dari eksplorasi layanan kecantikan, reservasi jadwal *multi-step booking*, keanggotaan loyalitas (*loyalty tiers & points*), hingga konsol operasional klinik, kasir POS, stok FEFO, dan modul KPI untuk staf/dokter/owner.
 
-Proyek ini dibangun menggunakan **Laravel 12**, **Tailwind CSS**, dan **Alpine.js** dengan pendekatan komponen modular (Laravel Blade Components) serta mematuhi panduan estetika medis-premium (*luxury aesthetic medical care*).
+Proyek ini dibangun menggunakan **Laravel 13**, **Tailwind CSS v4**, dan **Alpine.js** dengan pendekatan komponen modular (Laravel Blade Components) serta mematuhi panduan estetika medis-klinis (*"Catatan Klinis yang Diterbitkan seperti Majalah Profesional"*).
 
 ---
 
@@ -90,76 +90,81 @@ Sistem terbagi menjadi 4 pilar persona utama:
 
 ---
 
-## 📁 Struktur Direktori Dokumen & Sumber Daya
+## 📁 Struktur Direktori Sumber Daya Sistem
 
-```
+```text
 Project/
-├── Implementation Plan/                 # 📂 Dokumentasi Lengkap & Rencana Implementasi
-│   ├── README.md                        # Master Index Roadmap Fase 1 s/d Fase 9
-│   ├── Fase-01-Frontend-Design-System.md# Spesifikasi Design System & Token UI
-│   ├── Fase-02-Public-Website.md        # Spesifikasi Halaman Publik & Katalog
-│   ├── Fase-03-Booking-Flow.md          # Spesifikasi Alur Reservasi Multi-Step
-│   ├── Fase-04-Authentication.md        # Spesifikasi Login, Register, & Forgot Password
-│   ├── Fase-05-Customer-Dashboard.md    # Spesifikasi Portal Akun Pelanggan
-│   ├── Fase-06-07-Membership-Rewards.md # Spesifikasi Sistem Tier & Reward Loyalty
-│   ├── Fase-08-09-Appointments-Admin-Console.md # Spesifikasi Janji Temu & Konsol Admin
-│   └── Rancangan Sistem D'AEsthetic.pdf # Dokumen Acuan Awal Sistem
 ├── app/
-│   ├── Http/Controllers/                # Controllers (Home, Treatments, Admin, Customer)
-│   └── Support/                         # Data Mock Terpusat (DummyData, AdminDemoData, CustomerDemoData)
+│   ├── Http/Controllers/   # Controllers (Public, Customer, Admin, POS, KPI)
+│   ├── Models/             # Eloquent Models
+│   └── Services/           # Business Logic Services (Order, Loyalty, FEFO, PDF, Excel, KPI)
+├── database/
+│   ├── migrations/         # Skema database lengkap
+│   └── seeders/            # Seeder awal akun, katalog, membership, & KPI
+├── public/
+│   ├── build/              # Asset CSS, JS, & font terkompilasi siap deploy
+│   └── images/             # Logo, favicon, hero default, & gambar placeholder
 ├── resources/
-│   ├── css/                             # Konfigurasi Tailwind & CSS kustom
-│   ├── js/                              # Logika Frontend (Alpine.js & Wizard Booking)
+│   ├── css/                # Konfigurasi Tailwind v4 & CSS kustom
+│   ├── js/                 # Logika Frontend (Alpine.js, ApexCharts, Wizard Booking)
 │   └── views/
-│       ├── components/                  # Blade Components (ui, public, customer, admin)
-│       ├── layouts/                     # Master Layouts (public, auth, customer, admin)
-│       └── pages/                       # Halaman Tampilan Lengkap
+│       ├── components/     # Blade Components (ui, public, customer, admin, kpi)
+│       ├── layouts/        # Master Layouts
+│       └── pages/          # Halaman Tampilan Lengkap
 └── routes/
-    └── web.php                          # Pendaftaran Seluruh Rute Aplikasi
+    ├── web.php             # Rute utama (Publik, Customer, Admin & Owner)
+    └── kpi.php             # Rute modul KPI
 ```
 
 ---
 
-## ⚡ Panduan Instalasi & Menjalankan Aplikasi
+## ⚡ Panduan Instalasi & Deploy
 
 ### Kebutuhan Sistem
-- **PHP** >= 8.2
+- **PHP** >= 8.3
 - **Composer** >= 2.x
-- **Node.js** >= 18.x & **NPM**
+- **Node.js** >= 18.x & **NPM** *(opsional bila sudah menggunakan folder `public/build/` terkompilasi)*
 
-### Langkah Menjalankan Aplikasi
+### Langkah Menjalankan / Deploy Aplikasi
 
-1. **Clone repositori & buka direktori proyek:**
+1. **Clone repositori & masuk ke direktori proyek:**
    ```bash
-   cd /path/to/project
+   git clone https://github.com/SeMouEr/D-AEsthetic-Clinic-Web.git
+   cd D-AEsthetic-Clinic-Web
    ```
 
-2. **Install dependensi PHP & Node.js:**
+2. **Install dependensi PHP:**
    ```bash
-   composer install
-   npm install
+   composer install --no-dev --optimize-autoloader
    ```
+   *(Untuk pengembangan lokal: `composer install && npm install`)*
 
 3. **Salin file environment & generate App Key:**
    ```bash
    cp .env.example .env
    php artisan key:generate
    ```
-
-4. **Konfigurasi Database (Gunakan SQLite untuk demo cepat):**
+   Sesuaikan koneksi database di `.env` (SQLite atau MySQL). Bila memakai SQLite, buat file kosong terlebih dahulu:
    ```bash
-   # Pastikan file database/database.sqlite tersedia
-   php artisan migrate
+   touch database/database.sqlite
    ```
 
-5. **Kompilasi asset frontend menggunakan Vite:**
+4. **Jalankan migrasi & seeder awal (akun admin/owner & data master):**
    ```bash
-   npm run build
-   # atau untuk mode live reload:
-   npm run dev
+   php artisan migrate --seed
    ```
 
-6. **Jalankan local server Laravel:**
+5. **Buat symlink folder upload publik:**
+   ```bash
+   php artisan storage:link
+   ```
+
+6. **Kompilasi asset frontend *(opsional, karena `public/build/` sudah tersedia)*:**
+   ```bash
+   npm install && npm run build
+   ```
+
+7. **Jalankan server lokal (untuk pengujian lokal):**
    ```bash
    php artisan serve
    ```

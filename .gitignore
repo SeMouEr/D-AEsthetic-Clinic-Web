@@ -14,7 +14,6 @@
 /.zed
 /auth.json
 /node_modules
-/public/build
 /public/fonts-manifest.dev.json
 /public/hot
 /public/storage
@@ -60,3 +59,4 @@ Thumbs.db
 *.xlsx
 *.xls
 /*.sql
+/tests/e2e/.e2e-state.json

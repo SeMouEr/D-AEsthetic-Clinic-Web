@@ -1,0 +1,181 @@
+{
+  "_cormorant-garamond-400-italic-BLh7T8o8.woff": {
+    "file": "assets/cormorant-garamond-400-italic-BLh7T8o8.woff",
+    "src": "_cormorant-garamond-400-italic-BLh7T8o8.woff"
+  },
+  "_cormorant-garamond-400-italic-Dc_OZ8oc.woff2": {
+    "file": "assets/cormorant-garamond-400-italic-Dc_OZ8oc.woff2",
+    "src": "_cormorant-garamond-400-italic-Dc_OZ8oc.woff2"
+  },
+  "_cormorant-garamond-400-normal-B-1hWBU7.woff2": {
+    "file": "assets/cormorant-garamond-400-normal-B-1hWBU7.woff2",
+    "src": "_cormorant-garamond-400-normal-B-1hWBU7.woff2"
+  },
+  "_cormorant-garamond-400-normal-B7YtguxJ.woff": {
+    "file": "assets/cormorant-garamond-400-normal-B7YtguxJ.woff",
+    "src": "_cormorant-garamond-400-normal-B7YtguxJ.woff"
+  },
+  "_cormorant-garamond-500-italic-DhNIfkTX.woff": {
+    "file": "assets/cormorant-garamond-500-italic-DhNIfkTX.woff",
+    "src": "_cormorant-garamond-500-italic-DhNIfkTX.woff"
+  },
+  "_cormorant-garamond-500-italic-Y14P-dkT.woff2": {
+    "file": "assets/cormorant-garamond-500-italic-Y14P-dkT.woff2",
+    "src": "_cormorant-garamond-500-italic-Y14P-dkT.woff2"
+  },
+  "_cormorant-garamond-500-normal-BsRWmXhO.woff2": {
+    "file": "assets/cormorant-garamond-500-normal-BsRWmXhO.woff2",
+    "src": "_cormorant-garamond-500-normal-BsRWmXhO.woff2"
+  },
+  "_cormorant-garamond-500-normal-zIXX3Q-H.woff": {
+    "file": "assets/cormorant-garamond-500-normal-zIXX3Q-H.woff",
+    "src": "_cormorant-garamond-500-normal-zIXX3Q-H.woff"
+  },
+  "_cormorant-garamond-600-italic-BcJbkSJ4.woff": {
+    "file": "assets/cormorant-garamond-600-italic-BcJbkSJ4.woff",
+    "src": "_cormorant-garamond-600-italic-BcJbkSJ4.woff"
+  },
+  "_cormorant-garamond-600-italic-DCuhXWyK.woff2": {
+    "file": "assets/cormorant-garamond-600-italic-DCuhXWyK.woff2",
+    "src": "_cormorant-garamond-600-italic-DCuhXWyK.woff2"
+  },
+  "_cormorant-garamond-600-normal-2CBVLo0M.woff": {
+    "file": "assets/cormorant-garamond-600-normal-2CBVLo0M.woff",
+    "src": "_cormorant-garamond-600-normal-2CBVLo0M.woff"
+  },
+  "_cormorant-garamond-600-normal-Co1r35X9.woff2": {
+    "file": "assets/cormorant-garamond-600-normal-Co1r35X9.woff2",
+    "src": "_cormorant-garamond-600-normal-Co1r35X9.woff2"
+  },
+  "_cormorant-garamond-700-italic-1ifP4r4a.woff2": {
+    "file": "assets/cormorant-garamond-700-italic-1ifP4r4a.woff2",
+    "src": "_cormorant-garamond-700-italic-1ifP4r4a.woff2"
+  },
+  "_cormorant-garamond-700-italic-Bzi8PaWU.woff": {
+    "file": "assets/cormorant-garamond-700-italic-Bzi8PaWU.woff",
+    "src": "_cormorant-garamond-700-italic-Bzi8PaWU.woff"
+  },
+  "_cormorant-garamond-700-normal-DajfzrDU.woff2": {
+    "file": "assets/cormorant-garamond-700-normal-DajfzrDU.woff2",
+    "src": "_cormorant-garamond-700-normal-DajfzrDU.woff2"
+  },
+  "_cormorant-garamond-700-normal-O25Qpphb.woff": {
+    "file": "assets/cormorant-garamond-700-normal-O25Qpphb.woff",
+    "src": "_cormorant-garamond-700-normal-O25Qpphb.woff"
+  },
+  "_fonts-C2Nx_vHE.css": {
+    "file": "assets/fonts-C2Nx_vHE.css",
+    "src": "_fonts-C2Nx_vHE.css"
+  },
+  "_plus-jakarta-sans-300-italic-CPa3ngNl.woff": {
+    "file": "assets/plus-jakarta-sans-300-italic-CPa3ngNl.woff",
+    "src": "_plus-jakarta-sans-300-italic-CPa3ngNl.woff"
+  },
+  "_plus-jakarta-sans-300-italic-CxvIsiSW.woff2": {
+    "file": "assets/plus-jakarta-sans-300-italic-CxvIsiSW.woff2",
+    "src": "_plus-jakarta-sans-300-italic-CxvIsiSW.woff2"
+  },
+  "_plus-jakarta-sans-300-normal-n-kmFdAV.woff": {
+    "file": "assets/plus-jakarta-sans-300-normal-n-kmFdAV.woff",
+    "src": "_plus-jakarta-sans-300-normal-n-kmFdAV.woff"
+  },
+  "_plus-jakarta-sans-300-normal-ubitlNZx.woff2": {
+    "file": "assets/plus-jakarta-sans-300-normal-ubitlNZx.woff2",
+    "src": "_plus-jakarta-sans-300-normal-ubitlNZx.woff2"
+  },
+  "_plus-jakarta-sans-400-italic-BVaBttQe.woff": {
+    "file": "assets/plus-jakarta-sans-400-italic-BVaBttQe.woff",
+    "src": "_plus-jakarta-sans-400-italic-BVaBttQe.woff"
+  },
+  "_plus-jakarta-sans-400-italic-D5MFNpT-.woff2": {
+    "file": "assets/plus-jakarta-sans-400-italic-D5MFNpT-.woff2",
+    "src": "_plus-jakarta-sans-400-italic-D5MFNpT-.woff2"
+  },
+  "_plus-jakarta-sans-400-normal-BDKaGhyp.woff": {
+    "file": "assets/plus-jakarta-sans-400-normal-BDKaGhyp.woff",
+    "src": "_plus-jakarta-sans-400-normal-BDKaGhyp.woff"
+  },
+  "_plus-jakarta-sans-400-normal-Dhut76fR.woff2": {
+    "file": "assets/plus-jakarta-sans-400-normal-Dhut76fR.woff2",
+    "src": "_plus-jakarta-sans-400-normal-Dhut76fR.woff2"
+  },
+  "_plus-jakarta-sans-500-italic-CTQD41Q2.woff2": {
+    "file": "assets/plus-jakarta-sans-500-italic-CTQD41Q2.woff2",
+    "src": "_plus-jakarta-sans-500-italic-CTQD41Q2.woff2"
+  },
+  "_plus-jakarta-sans-500-italic-DJ7Oysgp.woff": {
+    "file": "assets/plus-jakarta-sans-500-italic-DJ7Oysgp.woff",
+    "src": "_plus-jakarta-sans-500-italic-DJ7Oysgp.woff"
+  },
+  "_plus-jakarta-sans-500-normal-Bf-nb4oT.woff2": {
+    "file": "assets/plus-jakarta-sans-500-normal-Bf-nb4oT.woff2",
+    "src": "_plus-jakarta-sans-500-normal-Bf-nb4oT.woff2"
+  },
+  "_plus-jakarta-sans-500-normal-DYtqi0QS.woff": {
+    "file": "assets/plus-jakarta-sans-500-normal-DYtqi0QS.woff",
+    "src": "_plus-jakarta-sans-500-normal-DYtqi0QS.woff"
+  },
+  "_plus-jakarta-sans-600-italic-5ssjdLIB.woff2": {
+    "file": "assets/plus-jakarta-sans-600-italic-5ssjdLIB.woff2",
+    "src": "_plus-jakarta-sans-600-italic-5ssjdLIB.woff2"
+  },
+  "_plus-jakarta-sans-600-italic-CIIWvMyh.woff": {
+    "file": "assets/plus-jakarta-sans-600-italic-CIIWvMyh.woff",
+    "src": "_plus-jakarta-sans-600-italic-CIIWvMyh.woff"
+  },
+  "_plus-jakarta-sans-600-normal-BR_Ojra4.woff": {
+    "file": "assets/plus-jakarta-sans-600-normal-BR_Ojra4.woff",
+    "src": "_plus-jakarta-sans-600-normal-BR_Ojra4.woff"
+  },
+  "_plus-jakarta-sans-600-normal-DLTa1BUW.woff2": {
+    "file": "assets/plus-jakarta-sans-600-normal-DLTa1BUW.woff2",
+    "src": "_plus-jakarta-sans-600-normal-DLTa1BUW.woff2"
+  },
+  "_plus-jakarta-sans-700-italic-B6fOe9QJ.woff2": {
+    "file": "assets/plus-jakarta-sans-700-italic-B6fOe9QJ.woff2",
+    "src": "_plus-jakarta-sans-700-italic-B6fOe9QJ.woff2"
+  },
+  "_plus-jakarta-sans-700-italic-DarEIpt8.woff": {
+    "file": "assets/plus-jakarta-sans-700-italic-DarEIpt8.woff",
+    "src": "_plus-jakarta-sans-700-italic-DarEIpt8.woff"
+  },
+  "_plus-jakarta-sans-700-normal-CfpNZvy6.woff2": {
+    "file": "assets/plus-jakarta-sans-700-normal-CfpNZvy6.woff2",
+    "src": "_plus-jakarta-sans-700-normal-CfpNZvy6.woff2"
+  },
+  "_plus-jakarta-sans-700-normal-DqEcQeE5.woff": {
+    "file": "assets/plus-jakarta-sans-700-normal-DqEcQeE5.woff",
+    "src": "_plus-jakarta-sans-700-normal-DqEcQeE5.woff"
+  },
+  "_plus-jakarta-sans-800-italic-Bbe61gy8.woff2": {
+    "file": "assets/plus-jakarta-sans-800-italic-Bbe61gy8.woff2",
+    "src": "_plus-jakarta-sans-800-italic-Bbe61gy8.woff2"
+  },
+  "_plus-jakarta-sans-800-italic-DDd9BXKJ.woff": {
+    "file": "assets/plus-jakarta-sans-800-italic-DDd9BXKJ.woff",
+    "src": "_plus-jakarta-sans-800-italic-DDd9BXKJ.woff"
+  },
+  "_plus-jakarta-sans-800-normal-BRNHt2w0.woff": {
+    "file": "assets/plus-jakarta-sans-800-normal-BRNHt2w0.woff",
+    "src": "_plus-jakarta-sans-800-normal-BRNHt2w0.woff"
+  },
+  "_plus-jakarta-sans-800-normal-CusIZhrK.woff2": {
+    "file": "assets/plus-jakarta-sans-800-normal-CusIZhrK.woff2",
+    "src": "_plus-jakarta-sans-800-normal-CusIZhrK.woff2"
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-N0dEH7Fq.css",
+    "name": "app",
+    "names": [
+      "app.css"
+    ],
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-B_C-6UQU.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  }
+}
