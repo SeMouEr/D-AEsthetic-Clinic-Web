@@ -60,3 +60,4 @@ Thumbs.db
 *.xls
 /*.sql
 /tests/e2e/.e2e-state.json
+PANDUAN_DEPLOY_DOMAINESIA.md

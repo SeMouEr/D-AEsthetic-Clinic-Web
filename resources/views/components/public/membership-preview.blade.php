@@ -166,26 +166,29 @@
                         <button 
                             type="button" 
                             @click="selectedTier = 'Bronze'"
-                            :class="selectedTier === 'Bronze' ? 'bg-surface-raised text-text-primary shadow-none font-bold border border-tier-bronze/40' : 'text-text-secondary hover:text-text-primary font-medium border border-transparent'"
-                            class="py-1 px-3 rounded-md text-xs transition-colors cursor-pointer"
+                            :class="selectedTier === 'Bronze' ? 'bg-surface-raised text-text-primary shadow-none font-bold border border-card-bronze-border/60' : 'text-text-secondary hover:text-text-primary font-medium border border-transparent'"
+                            class="py-1 px-2.5 rounded-md text-xs transition-colors cursor-pointer inline-flex items-center gap-1.5"
                         >
-                            Bronze
+                            <span class="w-2 h-2 rounded-full bg-card-bronze-surface border border-card-bronze-border/70 shrink-0" aria-hidden="true"></span>
+                            <span>Bronze</span>
                         </button>
                         <button 
                             type="button" 
                             @click="selectedTier = 'Silver'"
-                            :class="selectedTier === 'Silver' ? 'bg-surface-raised text-text-primary shadow-none font-bold border border-tier-silver/40' : 'text-text-secondary hover:text-text-primary font-medium border border-transparent'"
-                            class="py-1 px-3 rounded-md text-xs transition-colors cursor-pointer"
+                            :class="selectedTier === 'Silver' ? 'bg-surface-raised text-text-primary shadow-none font-bold border border-card-silver-band/60' : 'text-text-secondary hover:text-text-primary font-medium border border-transparent'"
+                            class="py-1 px-2.5 rounded-md text-xs transition-colors cursor-pointer inline-flex items-center gap-1.5"
                         >
-                            Silver
+                            <span class="w-2 h-2 rounded-full bg-card-silver-band shrink-0" aria-hidden="true"></span>
+                            <span>Silver</span>
                         </button>
                         <button 
                             type="button" 
                             @click="selectedTier = 'Gold'"
-                            :class="selectedTier === 'Gold' ? 'bg-surface-raised text-text-primary shadow-none font-bold border border-tier-gold/40' : 'text-text-secondary hover:text-text-primary font-medium border border-transparent'"
-                            class="py-1 px-3 rounded-md text-xs transition-colors cursor-pointer"
+                            :class="selectedTier === 'Gold' ? 'bg-surface-raised text-text-primary shadow-none font-bold border border-card-gold-band/60' : 'text-text-secondary hover:text-text-primary font-medium border border-transparent'"
+                            class="py-1 px-2.5 rounded-md text-xs transition-colors cursor-pointer inline-flex items-center gap-1.5"
                         >
-                            Gold
+                            <span class="w-2 h-2 rounded-full bg-card-gold-band shrink-0" aria-hidden="true"></span>
+                            <span>Gold</span>
                         </button>
                     </div>
                 </div>

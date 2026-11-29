@@ -17,52 +17,103 @@
                     D
                 </div>
                 <div>
-                    <h1 class="font-display font-bold text-base text-text-inverse leading-none">D'AEsthetic Design System</h1>
-                    <span class="text-xs text-brand-accent font-mono tracking-wide">Phase 1 Frontend Foundations &bull; 60–30–10 Palette</span>
+                    <h1 class="font-sans font-bold text-sm text-text-inverse leading-none">D'AEsthetic Design System</h1>
+                    <span class="text-xs text-brand-accent font-medium tracking-wide">Fondasi antarmuka &bull; Palet 60–30–10</span>
                 </div>
             </div>
             
             <div class="flex items-center gap-3">
-                <x-ui.badge variant="accent" size="sm" icon="sparkles">Phase 1 Complete</x-ui.badge>
-                <a href="#brand-colors" class="text-xs text-text-muted hover:text-white transition-colors">Documentation</a>
+                <x-ui.badge variant="accent" size="sm" icon="sparkles">Dokumentasi aktif</x-ui.badge>
+                <a href="#overview" class="text-xs text-text-on-dark-secondary hover:text-text-inverse transition-colors">Ringkasan</a>
             </div>
         </div>
     </header>
 
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-16">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-8">
+
+        <!-- Dashboard shell: navigation follows the real product surfaces. -->
+        <div class="grid grid-cols-1 lg:grid-cols-[240px_minmax(0,1fr)] gap-6 items-start">
+            <aside class="lg:sticky lg:top-24 bg-surface-raised border border-border-default rounded-lg p-4 space-y-4">
+                <div>
+                    <p class="text-[10px] uppercase tracking-[0.18em] font-bold text-text-secondary">Design system</p>
+                    <h2 class="font-sans text-lg font-bold text-text-primary mt-1">Inventaris antarmuka</h2>
+                </div>
+                <nav aria-label="Design system sections" class="space-y-1" data-ds-tabs>
+                    <button type="button" data-tab="overview" class="ds-tab w-full text-left rounded-md px-3 py-2 text-sm font-semibold bg-brand-primary text-text-inverse">Ringkasan</button>
+                    <button type="button" data-tab="foundations" class="ds-tab w-full text-left rounded-md px-3 py-2 text-sm font-semibold text-text-secondary hover:bg-surface-muted">Fondasi</button>
+                    <button type="button" data-tab="components" class="ds-tab w-full text-left rounded-md px-3 py-2 text-sm font-semibold text-text-secondary hover:bg-surface-muted">Komponen inti</button>
+                    <button type="button" data-tab="patterns" class="ds-tab w-full text-left rounded-md px-3 py-2 text-sm font-semibold text-text-secondary hover:bg-surface-muted">Pola dashboard</button>
+                    <button type="button" data-tab="domain" class="ds-tab w-full text-left rounded-md px-3 py-2 text-sm font-semibold text-text-secondary hover:bg-surface-muted">Pola klinik</button>
+                </nav>
+                <div class="border-t border-border-subtle pt-4 space-y-2">
+                    <p class="text-xs text-text-secondary leading-relaxed">Kategori disusun dari permukaan produk yang sudah terealisasi: public, customer, admin, dan KPI owner.</p>
+                    <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-success"><span class="w-1.5 h-1.5 rounded-full bg-success"></span>Rujukan: komponen Blade</span>
+                </div>
+            </aside>
+
+            <main class="min-w-0 space-y-10">
 
         <!-- Intro Banner -->
+        <section id="overview" data-ds-panel="overview" class="space-y-6">
         <div class="bg-surface-inverse text-text-inverse p-8 rounded-lg border border-border-default/60 shadow-none flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
             <div class="space-y-2 max-w-2xl">
                 <div class="flex items-center gap-2">
-                    <x-ui.badge variant="accent" size="sm">Brand System Approved</x-ui.badge>
-                    <span class="text-xs text-text-muted font-mono">Laravel 13 + Blade + Tailwind CSS</span>
+                    <x-ui.badge variant="accent" size="sm">Sistem yang digunakan</x-ui.badge>
+                    <span class="text-xs text-text-on-dark-secondary font-medium">Laravel 13 + Blade + Tailwind CSS</span>
                 </div>
-                <h2 class="font-display text-3xl font-bold text-text-inverse">D'AEsthetic Clinic Design System</h2>
-                <p class="text-xs text-text-muted leading-relaxed">
-                    Sistem Desain Frontend lengkap yang menjadi fondasi visual konsisten untuk Public Website, Customer Portal, Operational Admin Dashboard, dan Owner Executive Console.
+                <h2 class="font-sans text-2xl sm:text-3xl font-bold text-text-inverse tracking-tight">D'AEsthetic Clinic Design System</h2>
+                <p class="text-sm text-text-on-dark-secondary leading-relaxed">
+                    Panduan komponen yang dipakai di situs publik, portal pelanggan, dashboard operasional, dan konsol KPI owner.
                 </p>
             </div>
             <div class="bg-surface/10 p-4 rounded-lg border border-border-subtle/20 shrink-0 text-xs text-center space-y-1">
-                <span class="text-brand-accent font-bold block text-sm">Approachable Luxury</span>
-                <span class="text-text-muted block text-xs">Clean &bull; Soft &bull; Minimal &bull; Medical Beauty</span>
+                <span class="text-brand-accent font-bold block text-sm">Luxury yang ramah</span>
+                <span class="text-text-on-dark-secondary block text-xs">Bersih &bull; lembut &bull; minimal &bull; klinis</span>
             </div>
         </div>
 
+        <div class="grid grid-cols-2 xl:grid-cols-4 gap-4">
+            <div class="bg-surface-raised border border-border-default rounded-lg p-4"><span class="text-xs text-text-secondary">Kelompok fondasi</span><strong class="block text-2xl text-text-primary mt-1">3</strong><span class="text-xs text-text-secondary">Warna, tipografi, jarak</span></div>
+            <div class="bg-surface-raised border border-border-default rounded-lg p-4"><span class="text-xs text-text-secondary">Bagian komponen</span><strong class="block text-2xl text-text-primary mt-1">9</strong><span class="text-xs text-text-secondary">Input hingga umpan balik</span></div>
+            <div class="bg-surface-raised border border-border-default rounded-lg p-4"><span class="text-xs text-text-secondary">Area produk</span><strong class="block text-2xl text-text-primary mt-1">4</strong><span class="text-xs text-text-secondary">Publik, pelanggan, admin, KPI</span></div>
+            <div class="bg-surface-raised border border-border-default rounded-lg p-4"><span class="text-xs text-text-secondary">Partial antarmuka</span><strong class="block text-2xl text-text-primary mt-1">40+</strong><span class="text-xs text-text-secondary">Komponen Blade yang digunakan</span></div>
+        </div>
+
+        <div class="grid grid-cols-1 xl:grid-cols-2 gap-6">
+            <div class="bg-surface-raised border border-border-default rounded-lg p-5 space-y-4">
+                <div><p class="text-xs font-bold uppercase tracking-wider text-text-secondary">Cara membaca</p><h3 class="font-sans text-lg font-bold text-text-primary mt-1">Mulai dari fondasi, lalu pola</h3></div>
+                <div class="space-y-3 text-sm text-text-secondary">
+                    <div class="flex gap-3"><span class="font-mono text-brand-primary">01</span><span>Fondasi menentukan token visual yang dipakai di seluruh aplikasi.</span></div>
+                    <div class="flex gap-3"><span class="font-mono text-brand-primary">02</span><span>Komponen inti adalah elemen yang dipanggil sebagai `<x-ui.*>`.</span></div>
+                    <div class="flex gap-3"><span class="font-mono text-brand-primary">03</span><span>Pola dashboard dan klinik menunjukkan susunan pada alur yang nyata.</span></div>
+                </div>
+            </div>
+            <div class="bg-surface-muted border border-border-default rounded-lg p-5 space-y-4">
+                <div><p class="text-xs font-bold uppercase tracking-wider text-text-secondary">Cakupan implementasi</p><h3 class="font-sans text-lg font-bold text-text-primary mt-1">Yang sudah direalisasikan</h3></div>
+                <div class="flex flex-wrap gap-2">
+                    <x-ui.badge variant="success" size="sm">Booking & kalender</x-ui.badge><x-ui.badge variant="success" size="sm">POS & inventaris</x-ui.badge><x-ui.badge variant="success" size="sm">Membership & poin</x-ui.badge><x-ui.badge variant="success" size="sm">CMS situs publik</x-ui.badge><x-ui.badge variant="success" size="sm">Konsol KPI owner</x-ui.badge><x-ui.badge variant="success" size="sm">Laporan & ekspor</x-ui.badge>
+                </div>
+                <p class="text-xs text-text-secondary">Status di atas dipetakan dari halaman dan partial Blade yang tersedia di proyek ini, bukan dari komponen hipotetis.</p>
+            </div>
+        </div>
+        </section>
+
+        <div data-ds-panel="foundations" class="hidden space-y-16">
+
         <!-- 01 BRAND COLORS & 60-30-10 RULE -->
-        <section id="01-colors" class="space-y-6 scroll-mt-20">
+        <section id="01-colors" class="space-y-6 scroll-mt-20" data-ds-section="foundations">
             <div class="border-b border-border-default pb-3 flex items-baseline justify-between">
-                <h3 class="font-display text-2xl font-bold text-text-primary">01 Brand Colors & Color System</h3>
-                <span class="text-xs font-mono text-text-secondary">Approached with 60–30–10 Balance</span>
+                <h3 class="font-sans text-2xl font-bold text-text-primary tracking-tight">01 Warna dan token visual</h3>
+                <span class="text-xs font-mono text-text-secondary">Keseimbangan visual 60–30–10</span>
             </div>
 
             <!-- 60-30-10 Concept Bar -->
             <div class="bg-surface-muted p-6 rounded-lg border border-border-default space-y-4">
-                <h4 class="text-xs font-bold uppercase tracking-wider text-text-primary">Visual Proportion Rule (60% Surface — 30% Identity — 10% Accent)</h4>
-                <div class="h-8 rounded-md overflow-hidden flex font-mono text-xs font-bold text-white shadow-none">
-                    <div class="w-[60%] bg-surface text-text-primary border-r border-border-default flex items-center justify-center px-2">60% Warm Ivory Surface</div>
-                    <div class="w-[30%] bg-brand-primary flex items-center justify-center px-2">30% Primary Navy & Blue</div>
-                    <div class="w-[10%] bg-brand-accent flex items-center justify-center px-2">10% Peach Accent</div>
+                <h4 class="text-xs font-bold uppercase tracking-wider text-text-primary">Proporsi visual: 60% permukaan &mdash; 30% identitas &mdash; 10% aksen</h4>
+                <div class="h-9 rounded-md overflow-hidden flex font-mono text-xs font-bold shadow-none">
+                    <div class="w-[60%] bg-surface text-text-primary border-r border-border-default flex items-center justify-center px-2">60% Ivory</div>
+                    <div class="w-[30%] bg-brand-primary text-text-inverse flex items-center justify-center px-2">30% Navy</div>
+                    <div class="w-[10%] bg-brand-accent text-text-primary flex items-center justify-center px-2">10% Peach</div>
                 </div>
             </div>
 
@@ -72,8 +123,8 @@
                 <!-- 1. Surfaces (Ivory Paper Canvas) -->
                 <div class="bg-surface-raised p-5 rounded-lg border border-border-default space-y-3">
                     <div class="flex items-center justify-between">
-                        <h4 class="font-bold text-sm text-text-primary">1. Surfaces (Canvas)</h4>
-                        <span class="text-xs font-mono text-text-secondary">60% Visual Area</span>
+                        <h4 class="font-bold text-sm text-text-primary">1. Permukaan (kanvas)</h4>
+                        <span class="text-xs font-mono text-text-secondary">60% area visual</span>
                     </div>
                     <div class="grid grid-cols-2 gap-2 text-xs font-mono">
                         <div class="p-2.5 rounded-md bg-surface border border-border-default text-text-primary">
@@ -221,7 +272,7 @@
 
             <!-- Semantic Colors Summary -->
             <div class="bg-surface-muted p-5 rounded-lg border border-border-default space-y-3">
-                <h4 class="text-xs font-bold uppercase tracking-wider text-text-primary">Semantic Status Tokens (Success, Warning, Danger, Info)</h4>
+                <h4 class="text-xs font-bold uppercase tracking-wider text-text-primary">Token status: berhasil, peringatan, gagal, informasi</h4>
                 <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
                     <div class="p-3 bg-success-subtle border border-success/30 rounded-md text-xs text-success">
                         <span class="font-bold block">Success (#2F6B4F)</span>
@@ -244,9 +295,9 @@
         </section>
 
         <!-- 02 TYPOGRAPHY SYSTEM -->
-        <section id="02-typography" class="space-y-6 scroll-mt-20">
+        <section id="02-typography" class="space-y-6 scroll-mt-20" data-ds-section="foundations">
             <div class="border-b border-border-default pb-3 flex items-baseline justify-between">
-                <h3 class="font-display text-2xl font-bold text-text-primary">02 Typography System</h3>
+                <h3 class="font-sans text-2xl font-bold text-text-primary tracking-tight">02 Sistem tipografi</h3>
                 <span class="text-xs font-mono text-text-secondary">Display: Cormorant Garamond &bull; Body/UI: Plus Jakarta Sans</span>
             </div>
 
@@ -313,10 +364,10 @@
         </section>
 
         <!-- 03 SPACING & BORDER RADIUS & SHADOW SYSTEM -->
-        <section id="03-spacing" class="space-y-6 scroll-mt-20">
+        <section id="03-spacing" class="space-y-6 scroll-mt-20" data-ds-section="foundations">
             <div class="border-b border-border-default pb-3 flex items-baseline justify-between">
-                <h3 class="font-display text-2xl font-bold text-text-primary">03 Spacing, Radius & Subtle Shadows</h3>
-                <span class="text-xs font-mono text-text-secondary">Standardized Layout Math</span>
+                <h3 class="font-sans text-2xl font-bold text-text-primary tracking-tight">03 Jarak, radius, dan elevasi</h3>
+                <span class="text-xs font-mono text-text-secondary">Skala tata letak yang konsisten</span>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -339,7 +390,7 @@
                         </div>
                         <div class="flex items-center gap-3">
                             <div class="w-8 h-4 bg-brand-accent"></div>
-                            <span>20-24px - Component padding</span>
+                            <span>20–24px &mdash; padding komponen</span>
                         </div>
                         <div class="flex items-center gap-3">
                             <div class="w-12 h-4 bg-brand-accent"></div>
@@ -376,16 +427,19 @@
         </section>
 
         <!-- 04 BUTTON SYSTEM -->
-        <section id="04-buttons" class="space-y-6 scroll-mt-20">
+        </div>
+
+        <div data-ds-panel="components" class="hidden space-y-16">
+        <section id="04-buttons" class="space-y-6 scroll-mt-20" data-ds-section="components">
             <div class="border-b border-border-default pb-3 flex items-baseline justify-between">
-                <h3 class="font-display text-2xl font-bold text-text-primary">04 Button System Component</h3>
+                <h3 class="font-sans text-2xl font-bold text-text-primary tracking-tight">04 Tombol</h3>
                 <span class="text-xs font-mono text-text-secondary">&lt;x-ui.button&gt;</span>
             </div>
 
             <div class="bg-surface-muted p-6 rounded-lg border border-border-default space-y-6">
                 <!-- Variants Matrix -->
                 <div class="space-y-3">
-                    <h4 class="text-xs font-bold uppercase tracking-wider text-text-primary">Button Variants</h4>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-text-primary">Varian tombol</h4>
                     <div class="flex flex-wrap items-center gap-3">
                         <x-ui.button variant="primary">Primary Navy</x-ui.button>
                         <x-ui.button variant="secondary">Secondary Blue</x-ui.button>
@@ -401,23 +455,23 @@
 
                 <!-- Sizes & Icons -->
                 <div class="space-y-3 border-t border-border-default pt-5">
-                    <h4 class="text-xs font-bold uppercase tracking-wider text-text-primary">Sizes & Icon States</h4>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-text-primary">Ukuran dan keadaan ikon</h4>
                     <div class="flex flex-wrap items-center gap-4">
                         <x-ui.button variant="primary" size="sm" iconLeft="sparkles">Small (sm)</x-ui.button>
                         <x-ui.button variant="primary" size="md" iconLeft="calendar">Medium (md)</x-ui.button>
                         <x-ui.button variant="primary" size="lg" iconRight="arrow-right">Large (lg)</x-ui.button>
                         <x-ui.button variant="outline" size="md" iconOnly iconLeft="heart" title="Favorit" />
                         <x-ui.button variant="secondary" size="md" loading>Memproses</x-ui.button>
-                        <x-ui.button variant="primary" size="md" disabled>Disabled State</x-ui.button>
+                        <x-ui.button variant="primary" size="md" disabled>Nonaktif</x-ui.button>
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- 05 FORM COMPONENTS -->
-        <section id="05-forms" class="space-y-6 scroll-mt-20">
+        <section id="05-forms" class="space-y-6 scroll-mt-20" data-ds-section="components">
             <div class="border-b border-border-default pb-3 flex items-baseline justify-between">
-                <h3 class="font-display text-2xl font-bold text-text-primary">05 Form Input Components</h3>
+                <h3 class="font-sans text-2xl font-bold text-text-primary tracking-tight">05 Input formulir</h3>
                 <span class="text-xs font-mono text-text-secondary">&lt;x-ui.input&gt; &bull; &lt;x-ui.select&gt; &bull; &lt;x-ui.textarea&gt;</span>
             </div>
 
@@ -514,9 +568,9 @@
         </section>
 
         <!-- 06 CARD SYSTEM SHOWCASE -->
-        <section id="06-cards" class="space-y-6 scroll-mt-20">
+        <section id="06-cards" class="space-y-6 scroll-mt-20" data-ds-section="components">
             <div class="border-b border-border-default pb-3 flex items-baseline justify-between">
-                <h3 class="font-display text-2xl font-bold text-text-primary">06 Card System Component</h3>
+                <h3 class="font-sans text-2xl font-bold text-text-primary tracking-tight">06 Kartu</h3>
                 <span class="text-xs font-mono text-text-secondary">&lt;x-ui.card&gt; Variants</span>
             </div>
 
@@ -556,9 +610,9 @@
         </section>
 
         <!-- 07 BADGES & 08 STATUS SYSTEM SHOWCASE -->
-        <section id="07-badges" class="space-y-6 scroll-mt-20">
+        <section id="07-badges" class="space-y-6 scroll-mt-20" data-ds-section="components">
             <div class="border-b border-border-default pb-3 flex items-baseline justify-between">
-                <h3 class="font-display text-2xl font-bold text-text-primary">07 Badges & 08 Status Indicators</h3>
+                <h3 class="font-sans text-2xl font-bold text-text-primary tracking-tight">07 Badge dan indikator status</h3>
                 <span class="text-xs font-mono text-text-secondary">&lt;x-ui.badge&gt;</span>
             </div>
 
@@ -566,7 +620,7 @@
 
                 <!-- Membership Tiers -->
                 <div class="space-y-3">
-                    <h4 class="text-xs font-bold uppercase tracking-wider text-text-primary">Membership Tiers</h4>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-text-primary">Tingkatan membership</h4>
                     <div class="flex flex-wrap gap-3">
                         <x-ui.badge variant="bronze" icon="award">Bronze (0 Point)</x-ui.badge>
                         <x-ui.badge variant="silver" icon="award">Silver (1.000 Point)</x-ui.badge>
@@ -576,7 +630,7 @@
 
                 <!-- Booking Statuses -->
                 <div class="space-y-3 border-t border-border-default pt-5">
-                    <h4 class="text-xs font-bold uppercase tracking-wider text-text-primary">Booking Statuses</h4>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-text-primary">Status booking</h4>
                     <div class="flex flex-wrap gap-3">
                         <x-ui.badge variant="warning" icon="clock">Pending Approval</x-ui.badge>
                         <x-ui.badge variant="secondary" icon="check">Confirmed</x-ui.badge>
@@ -588,7 +642,7 @@
 
                 <!-- Payment & Promo Statuses -->
                 <div class="space-y-3 border-t border-border-default pt-5">
-                    <h4 class="text-xs font-bold uppercase tracking-wider text-text-primary">Payment & Promo Statuses</h4>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-text-primary">Status pembayaran dan promo</h4>
                     <div class="flex flex-wrap gap-3">
                         <x-ui.badge variant="success" icon="check">Paid</x-ui.badge>
                         <x-ui.badge variant="danger" icon="alert-circle">Unpaid</x-ui.badge>
@@ -602,9 +656,9 @@
         </section>
 
         <!-- 09 TABLE SYSTEM SHOWCASE -->
-        <section id="09-tables" class="space-y-6 scroll-mt-20">
+        <section id="09-tables" class="space-y-6 scroll-mt-20" data-ds-section="components">
             <div class="border-b border-border-default pb-3 flex items-baseline justify-between">
-                <h3 class="font-display text-2xl font-bold text-text-primary">09 Table System Component</h3>
+                <h3 class="font-sans text-2xl font-bold text-text-primary tracking-tight">09 Tabel data operasional</h3>
                 <span class="text-xs font-mono text-text-secondary">&lt;x-ui.table&gt; Operational Data Table</span>
             </div>
 
@@ -645,41 +699,71 @@
             />
         </section>
 
+        <!-- Complete inventory of the reusable Blade components available in this project. -->
+        <section id="component-inventory" class="space-y-6 scroll-mt-20" data-ds-section="components">
+            <div class="border-b border-border-default pb-3 flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between">
+                <h3 class="font-sans text-2xl font-bold text-text-primary">Katalog komponen yang tersedia</h3>
+                <span class="text-xs font-mono text-text-secondary">44 komponen pada resources/views/components/ui</span>
+            </div>
+
+            <div class="bg-surface-raised rounded-lg border border-border-default p-5 space-y-5">
+                <p class="text-sm leading-relaxed text-text-secondary">Katalog ini menjadi daftar pengecekan agar setiap komponen reusable yang benar-benar ada di proyek tetap terdokumentasi, termasuk komponen yang tidak memerlukan contoh penuh di halaman ini.</p>
+                <x-ui.tabs
+                    :tabs="[
+                        ['id' => 'input', 'label' => 'Input & pilihan', 'badge' => '12'],
+                        ['id' => 'display', 'label' => 'Tampilan data', 'badge' => '14'],
+                        ['id' => 'feedback', 'label' => 'Umpan balik', 'badge' => '10'],
+                        ['id' => 'domain', 'label' => 'Klinik & booking', 'badge' => '9'],
+                    ]"
+                    active="input"
+                />
+                <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 text-sm">
+                    <div class="space-y-2"><p class="font-semibold text-text-primary">Input & pilihan</p><p class="text-xs text-text-secondary leading-relaxed">input, textarea, select, checkbox, radio, toggle, date-picker, time-picker, file-upload, field, filter-chip, slot-picker</p></div>
+                    <div class="space-y-2"><p class="font-semibold text-text-primary">Tampilan data</p><p class="text-xs text-text-secondary leading-relaxed">button, card, table, stat, price, badge, avatar, icon, icon-button, link, section, skeleton, tabs, table-action</p></div>
+                    <div class="space-y-2"><p class="font-semibold text-text-primary">Umpan balik & overlay</p><p class="text-xs text-text-secondary leading-relaxed">alert, toast, empty-state, modal, confirmation-modal, action-dialog, drawer, lazy-image, sequence-order, stepper</p></div>
+                    <div class="space-y-2"><p class="font-semibold text-text-primary">Klinik & booking</p><p class="text-xs text-text-secondary leading-relaxed">booking-card, treatment-card, product-card, promo-card, membership-card, point-balance, point-ledger, point-simulation</p></div>
+                </div>
+            </div>
+        </section>
+
         <!-- 10 LAYOUT SYSTEM PREVIEW -->
-        <section id="10-layouts" class="space-y-6 scroll-mt-20">
+        </div>
+
+        <div data-ds-panel="patterns" class="hidden space-y-16">
+        <section id="10-layouts" class="space-y-6 scroll-mt-20" data-ds-section="patterns">
             <div class="border-b border-border-default pb-3 flex items-baseline justify-between">
-                <h3 class="font-display text-2xl font-bold text-text-primary">10 Layout System Templates</h3>
-                <span class="text-xs font-mono text-text-secondary">Public, Customer, Admin & Owner Layouts</span>
+                <h3 class="font-sans text-2xl font-bold text-text-primary tracking-tight">10 Struktur halaman</h3>
+                <span class="text-xs font-mono text-text-secondary">Situs publik, pelanggan, admin, dan owner</span>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
                 <div class="bg-surface-muted p-4 rounded-lg border border-border-default text-center space-y-2">
                     <x-ui.badge variant="primary" size="sm">PUBLIC WEBSITE</x-ui.badge>
-                    <h5 class="font-bold text-xs text-text-primary">Spacious & Editorial</h5>
-                    <p class="text-xs text-text-secondary">Navbar, Hero Banner, Treatment Catalog, CTA WhatsApp.</p>
+                    <h5 class="font-bold text-xs text-text-primary">Lapang dan editorial</h5>
+                    <p class="text-xs text-text-secondary">Navigasi, hero, katalog treatment, dan CTA WhatsApp.</p>
                 </div>
                 <div class="bg-surface-muted p-4 rounded-lg border border-border-default text-center space-y-2">
                     <x-ui.badge variant="secondary" size="sm">CUSTOMER PORTAL</x-ui.badge>
-                    <h5 class="font-bold text-xs text-text-primary">Friendly & Personal</h5>
-                    <p class="text-xs text-text-secondary">Sidebar, Booking Status, Digital ID Card, Rewards.</p>
+                    <h5 class="font-bold text-xs text-text-primary">Ramah dan personal</h5>
+                    <p class="text-xs text-text-secondary">Sidebar, status booking, kartu digital, dan reward.</p>
                 </div>
                 <div class="bg-surface-muted p-4 rounded-lg border border-border-default text-center space-y-2">
                     <x-ui.badge variant="neutral" size="sm">ADMIN DASHBOARD</x-ui.badge>
-                    <h5 class="font-bold text-xs text-text-primary">Operational & Dense</h5>
-                    <p class="text-xs text-text-secondary">Booking Approval, Point Ledger, Clinical Notes, Reports.</p>
+                    <h5 class="font-bold text-xs text-text-primary">Operasional dan padat data</h5>
+                    <p class="text-xs text-text-secondary">Persetujuan booking, riwayat poin, catatan klinis, dan laporan.</p>
                 </div>
                 <div class="bg-surface-muted p-4 rounded-lg border border-border-default text-center space-y-2">
                     <x-ui.badge variant="accent" size="sm">OWNER DASHBOARD</x-ui.badge>
-                    <h5 class="font-bold text-xs text-text-primary">Executive Analytics</h5>
-                    <p class="text-xs text-text-secondary">Revenue Trends, Audit Log, User Management, Analytics.</p>
+                    <h5 class="font-bold text-xs text-text-primary">Analitik eksekutif</h5>
+                    <p class="text-xs text-text-secondary">Tren pendapatan, audit log, pengguna, dan analitik.</p>
                 </div>
             </div>
         </section>
 
         <!-- 11 FEEDBACK & ALERTS -->
-        <section id="11-feedback" class="space-y-6 scroll-mt-20">
+        <section id="11-feedback" class="space-y-6 scroll-mt-20" data-ds-section="patterns">
             <div class="border-b border-border-default pb-3 flex items-baseline justify-between">
-                <h3 class="font-display text-2xl font-bold text-text-primary">11 Feedback & Alert Components</h3>
+                <h3 class="font-sans text-2xl font-bold text-text-primary tracking-tight">11 Umpan balik dan peringatan</h3>
                 <span class="text-xs font-mono text-text-secondary">&lt;x-ui.alert&gt; &bull; &lt;x-ui.toast&gt;</span>
             </div>
 
@@ -700,7 +784,7 @@
                 </div>
 
                 <div class="space-y-4 bg-surface-muted p-5 rounded-lg border border-border-default">
-                    <h4 class="text-xs font-bold uppercase tracking-wider text-text-primary">Toast Notifications Visual</h4>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-text-primary">Contoh notifikasi toast</h4>
                     <x-ui.toast type="success" title="Poin Berhasil Ditambahkan" message="+150 Point ditambahkan dari Treatment Hydra Facial" />
                     <x-ui.toast type="warning" title="Poin Segera Kadaluwarsa" message="50 Poin loyalty Anda tersisa 3 hari lagi" />
                 </div>
@@ -708,16 +792,16 @@
         </section>
 
         <!-- 12 MODAL & 14 AVATAR SHOWCASE -->
-        <section id="12-modal" class="space-y-6 scroll-mt-20">
+        <section id="12-modal" class="space-y-6 scroll-mt-20" data-ds-section="patterns">
             <div class="border-b border-border-default pb-3 flex items-baseline justify-between">
-                <h3 class="font-display text-2xl font-bold text-text-primary">12 Modal Overlay & 14 User Avatars</h3>
+                <h3 class="font-sans text-2xl font-bold text-text-primary tracking-tight">12 Modal dan avatar pengguna</h3>
                 <span class="text-xs font-mono text-text-secondary">&lt;x-ui.modal&gt; &bull; &lt;x-ui.avatar&gt;</span>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <!-- Avatars showcase -->
                 <div class="bg-surface-muted p-5 rounded-lg border border-border-default space-y-4">
-                    <h4 class="text-xs font-bold uppercase tracking-wider text-text-primary">User Avatars (With Initials & Status)</h4>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-text-primary">Avatar pengguna dengan inisial dan status</h4>
                     <div class="flex items-center gap-4">
                         <x-ui.avatar name="dr. Eny" size="xl" status="online" />
                         <x-ui.avatar name="Siti Rahma" size="lg" status="busy" />
@@ -728,8 +812,8 @@
 
                 <!-- Modal Preview Card -->
                 <div class="bg-surface-muted p-5 rounded-lg border border-border-default space-y-3">
-                    <h4 class="text-xs font-bold uppercase tracking-wider text-text-primary">Modal Preview Trigger</h4>
-                    <p class="text-xs text-text-secondary">Modal standar dilengkapi backdrop Navy 40%, shadow-overlay, header clean, dan action button.</p>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-text-primary">Tombol pratinjau modal</h4>
+                    <p class="text-xs text-text-secondary">Modal standar menggunakan backdrop navy 40%, shadow-overlay, header ringkas, dan tombol aksi yang jelas.</p>
                     <x-ui.button variant="primary" size="sm" iconLeft="sparkles">
                         Preview Modal Confirmation
                     </x-ui.button>
@@ -738,9 +822,9 @@
         </section>
 
         <!-- 15 ICON SYSTEM SHOWCASE -->
-        <section id="15-icons" class="space-y-6 scroll-mt-20">
+        <section id="15-icons" class="space-y-6 scroll-mt-20" data-ds-section="patterns">
             <div class="border-b border-border-default pb-3 flex items-baseline justify-between">
-                <h3 class="font-display text-2xl font-bold text-text-primary">15 Icon System Library (Lucide Icons)</h3>
+                <h3 class="font-sans text-2xl font-bold text-text-primary tracking-tight">15 Ikon</h3>
                 <span class="text-xs font-mono text-text-secondary">&lt;x-ui.icon&gt;</span>
             </div>
 
@@ -757,17 +841,17 @@
         </section>
 
         <!-- 16 LOADING & 17 EMPTY STATES -->
-        <section id="16-loading" class="space-y-6 scroll-mt-20">
+        <section id="16-loading" class="space-y-6 scroll-mt-20" data-ds-section="patterns">
             <div class="border-b border-border-default pb-3 flex items-baseline justify-between">
-                <h3 class="font-display text-2xl font-bold text-text-primary">16 Lazy Loading, Skeleton & 17 Empty State</h3>
-                <span class="text-xs font-mono text-text-secondary">Editorial Progressive Reveal & Skeleton</span>
+                <h3 class="font-sans text-2xl font-bold text-text-primary tracking-tight">16 Memuat data dan keadaan kosong</h3>
+                <span class="text-xs font-mono text-text-secondary">Pemuatan bertahap dan skeleton</span>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
 
                 <!-- Skeleton Loader -->
                 <div class="bg-surface-raised p-5 rounded-lg border border-border-default space-y-3">
-                    <h4 class="text-xs font-bold uppercase tracking-wider text-text-primary">Editorial Skeleton Loader</h4>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-text-primary">Skeleton saat data dimuat</h4>
                     <div class="space-y-3">
                         <x-ui.skeleton variant="card" class="h-32" />
                         <x-ui.skeleton variant="title" />
@@ -777,7 +861,7 @@
 
                 <!-- Progressive Lazy Image -->
                 <div class="bg-surface-raised p-5 rounded-lg border border-border-default space-y-3">
-                    <h4 class="text-xs font-bold uppercase tracking-wider text-text-primary">Lazy Image (Warm Sand Placeholder)</h4>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-text-primary">Gambar lazy-load dengan placeholder</h4>
                     <x-ui.lazy-image
                         src="/images/placeholder/treatment.jpg"
                         alt="Contoh Lazy Image"
@@ -804,10 +888,13 @@
         </section>
 
         <!-- 18 MEMBERSHIP & 19 BOOKING & 20 TREATMENT SPECIALIZED COMPONENTS -->
-        <section id="18-specialized" class="space-y-6 scroll-mt-20">
+        </div>
+
+        <div data-ds-panel="domain" class="hidden space-y-16">
+        <section id="18-specialized" class="space-y-6 scroll-mt-20" data-ds-section="domain">
             <div class="border-b border-border-default pb-3 flex items-baseline justify-between">
-                <h3 class="font-display text-2xl font-bold text-text-primary">18 Membership & 19 Booking & 20 Treatment Components</h3>
-                <span class="text-xs font-mono text-text-secondary">Domain Specialized UI</span>
+                <h3 class="font-sans text-2xl font-bold text-text-primary tracking-tight">17 Pola membership, booking, dan treatment</h3>
+                <span class="text-xs font-mono text-text-secondary">Komponen khusus alur klinik</span>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -858,12 +945,44 @@
 
             </div>
         </section>
+        </div>
+            </main>
+        </div>
 
     </div>
 
-    <footer class="bg-surface-inverse text-text-muted text-xs py-6 border-t border-border-default text-center">
-        D'AEsthetic Clinic by dr. Eny &bull; Phase 1 Frontend Design System &bull; 2026
+    <footer class="bg-surface-inverse text-text-on-dark-secondary text-xs py-6 border-t border-border-default text-center">
+        D'AEsthetic Clinic by dr. Eny &bull; Design system aplikasi &bull; 2026
     </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const tabs = [...document.querySelectorAll('[data-ds-tabs] [data-tab]')];
+            const panels = [...document.querySelectorAll('[data-ds-panel]')];
+
+            const activate = (name, updateHash = true) => {
+                tabs.forEach((tab) => {
+                    const active = tab.dataset.tab === name;
+                    tab.classList.toggle('bg-brand-primary', active);
+                    tab.classList.toggle('text-text-inverse', active);
+                    tab.classList.toggle('text-text-secondary', !active);
+                    if (!active) tab.classList.remove('bg-brand-primary');
+                    tab.setAttribute('aria-selected', active ? 'true' : 'false');
+                });
+                panels.forEach((panel) => panel.classList.toggle('hidden', panel.dataset.dsPanel !== name));
+                if (updateHash) history.replaceState(null, '', `#${name}`);
+            };
+
+            tabs.forEach((tab) => tab.addEventListener('click', () => activate(tab.dataset.tab)));
+            const requested = window.location.hash.replace('#', '');
+            const requestedSection = document.getElementById(requested);
+            const requestedTab = tabs.some((tab) => tab.dataset.tab === requested)
+                ? requested
+                : requestedSection?.dataset.dsSection;
+            activate(requestedTab || 'overview', false);
+            if (requestedSection) requestedSection.scrollIntoView({ block: 'start' });
+        });
+    </script>
 
 </body>
 </html>

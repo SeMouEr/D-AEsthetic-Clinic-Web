@@ -84,6 +84,29 @@
   --color-tier-silver: #8A96A3;         /* Brushed Clinical Silver */
   --color-tier-bronze: #B5502A;         /* Warm Copper Bronze */
 
+  /* Membership Card Surfaces & Inks per Tier (Dark Metallic Silk-Wave Palette) */
+  --color-card-bronze-surface: #3B1B0F;   /* Deep Burnished Copper Base */
+  --color-card-bronze-elevated: #2D150C;  /* Matte Dark Bronze Pill Surface */
+  --color-card-bronze-border: #C97E54;    /* Luminous Copper Rim & Hairline */
+  --color-card-bronze-accent: #E5A077;    /* Highlight Copper Stroke */
+  --color-card-bronze-ink-sub: #EAD8CE;   /* Warm Ivory-Sand Label */
+
+  --color-card-silver-surface: #262E38;   /* Deep Brushed Gunmetal Silver Base */
+  --color-card-silver-elevated: #1E252E;  /* Matte Dark Steel Pill Surface */
+  --color-card-silver-border: #9CA9B7;    /* Luminous Sterling Silver Rim & Hairline */
+  --color-card-silver-band: #C4CED9;      /* Highlight Silver Stroke */
+  --color-card-silver-chip: #202731;      /* Dark Steel Chip Interior */
+  --color-card-silver-ink: #FFFFFF;       /* Crisp White Primary Ink */
+  --color-card-silver-ink-sub: #D6DEE7;   /* Cool Silver-White Label */
+
+  --color-card-gold-surface: #1A140A;     /* Deep Obsidian-Gold Base */
+  --color-card-gold-elevated: #18130A;    /* Matte Dark Gold Pill Surface */
+  --color-card-gold-border: #D4AC4A;      /* Luminous Sovereign Gold Rim & Hairline */
+  --color-card-gold-band: #E9C76B;        /* Highlight Gold Stroke */
+  --color-card-gold-chip: #1E170C;        /* Dark Gold Chip Interior */
+  --color-card-gold-ink: #FFFFFF;         /* Crisp White Primary Ink */
+  --color-card-gold-ink-sub: #EDE0BF;     /* Warm Champagne-White Label */
+
   /* Selection & Information Tint */
   --color-selection: #ECEDF6;       /* Lavender row selection tint / info subtle */
   --color-info-subtle: #ECEDF6;     /* Soft Lavender background */
@@ -204,6 +227,7 @@ input[type="number"] {
   --color-text-primary: var(--color-text-on-dark, #FEFBF2);
   --color-text-secondary: var(--color-text-on-dark-secondary, #D9DEE4);
   --color-text-tertiary: var(--color-text-on-dark-tertiary, #B8C4D0);
+  --color-text-muted: var(--color-text-on-dark-secondary, #D9DEE4);
   --color-border-default: var(--color-border-on-dark, #8EA3B8);
   --color-border-subtle: rgba(142, 163, 184, 0.35);
 }
